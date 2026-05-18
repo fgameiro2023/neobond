@@ -76,9 +76,9 @@ export default function CapacitacaoPage() {
                   <Sun className="w-4 h-4" />
                   <span>Método Canguru</span>
                 </div>
-                <h2 className="font-serif text-3xl md:text-4xl font-bold text-gray-900">O Poder do Pele com Pele</h2>
+                <h2 className="font-serif text-3xl md:text-4xl font-bold text-gray-900">O Poder da Pele com Pele</h2>
                 <p className="text-gray-600 leading-relaxed">
-                  O Método Canguru consiste em colocar o bebé despido (apenas com fralda) contra o seu peito nu. É o medicamento mais potente que existe para a estabilidade do bebé.
+                  Se a situação clínica do seu bebé o permitir, poderá realizar o Método Canguru que consiste em colocar o bebé despido (apenas com fralda) contra o seu peito nu. É o &quot;medicamento&quot; mais potente que existe para a estabilidade do bebé.
                 </p>
                 <div className="space-y-4">
                   {[
