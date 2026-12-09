@@ -1,6 +1,0 @@
-{
-  "name": "NeoBond",
-  "description": "Guia de apoio e capacitação para pais na Unidade de Cuidados Intensivos Neonatais (UCIN).",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

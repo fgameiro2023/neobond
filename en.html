@@ -1,0 +1,1267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NeoBond · Together in the Neonatal Intensive Care Unit (NICU)</title>
+<meta name="claude:search" content="A bilingual guide website for parents of babies in neonatal intensive care, with unit rules, an equipment explainer with an interactive monitor, a glossary, kangaroo care guidance, a corrected-age calculator, a printable diary and a discharge checklist. Purple, calm design with cards and accordions. Also known as a NICU parent guide.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="A guide for parents of babies in a Neonatal Intensive Care Unit (NICU): equipment, glossary, Kangaroo Care, emotions, getting ready for discharge and warning signs.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Cpath d='M17 29C6.5 21.5 3.5 15.5 6.2 10.6 8.8 6 14.3 6.3 17 10.4 19.7 6.3 25.2 6 27.8 10.6 30.5 15.5 27.5 21.5 17 29Z' fill='%23EEE7F7' stroke='%235B3A8E' stroke-width='1.8'/%3E%3Cpath d='M4 17.5h7.5l2-4 3 7 2.2-5 1.6 2H30' fill='none' stroke='%23B4507A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#5B3A8E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NeoBond">
+<style>
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/AtkinsonHyperlegible-italic-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/AtkinsonHyperlegible-italic-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/AtkinsonHyperlegible-normal-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/AtkinsonHyperlegible-normal-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/AtkinsonHyperlegible-normal-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/AtkinsonHyperlegible-normal-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/BricolageGrotesque-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/BricolageGrotesque-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/BricolageGrotesque-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/BricolageGrotesque-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<link rel="preload" href="fonts/AtkinsonHyperlegible-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Layout: cabeçalho fixo com navegação por secções; cada secção é uma "vista" com texto a ~68ch e grelhas de cartões que passam a uma coluna no telemóvel. */
+:root{
+  --bg:#F7F5FA; --surface:#FFFFFF; --ink:#241E2E; --muted:#5E5670; --line:#E1DAEB;
+  --primary:#5B3A8E; --primary-ink:#FFFFFF; --primary-soft:#EEE7F7;
+  --accent:#B4507A; --accent-soft:#FAE9F0;
+  --red:#B3261E; --red-soft:#FCE8E6; --amber:#8F5300; --amber-soft:#FDF1DC; --green:#26734A; --green-soft:#E3F3E9;
+  --screen:#0A1110; --screen-line:#22302E; --hr:#3EE07A; --spo2:#3FD3F0; --rr:#F4D35E;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --radius:14px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#15121B; --surface:#1E1927; --ink:#ECE6F3; --muted:#ABA1BB; --line:#342C40;
+  --primary:#C3A8EE; --primary-ink:#1A1325; --primary-soft:#2C2240;
+  --accent:#F293B8; --accent-soft:#3A1F2C;
+  --red:#FF8F86; --red-soft:#3A1715; --amber:#F2B65A; --amber-soft:#35270F; --green:#7DD4A2; --green-soft:#15301F;
+  color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#15121B; --surface:#1E1927; --ink:#ECE6F3; --muted:#ABA1BB; --line:#342C40;
+  --primary:#C3A8EE; --primary-ink:#1A1325; --primary-soft:#2C2240;
+  --accent:#F293B8; --accent-soft:#3A1F2C;
+  --red:#FF8F86; --red-soft:#3A1715; --amber:#F2B65A; --amber-soft:#35270F; --green:#7DD4A2; --green-soft:#15301F;
+  color-scheme:dark;}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+a{color:var(--primary);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,5vw,3.1rem);font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(1.5rem,3.2vw,2rem);font-weight:700}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.prose{max-width:68ch;display:grid;gap:.9rem}
+p.prose{display:block}
+.prose ul,.prose ol{margin:0;padding-left:1.3rem;display:grid;gap:.35rem}
+.muted{color:var(--muted)}
+.ph{background:var(--accent-soft);color:var(--accent);border-radius:4px;padding:0 .3em;font-weight:700;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.skip{position:absolute;left:-999px;top:0}
+.skip:focus{left:16px;top:16px;z-index:20;background:var(--surface);padding:.5rem 1rem}
+
+/* Cabeçalho */
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);font-family:var(--display);font-weight:700;font-size:1.1rem}
+.brand svg{flex:none}
+@media (max-width:640px){.brand svg.logo{width:46px;height:46px}}
+.wordmark{display:grid;line-height:1}
+.wm{font-family:var(--display);font-size:clamp(1.9rem,1.1rem + 2.6vw,2.9rem);letter-spacing:-.03em}
+.wm .neo{font-weight:500;color:var(--primary)}
+.wm .bond{font-weight:700;color:var(--accent)}
+.wordmark .tag{font-family:var(--body);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:.2rem}
+abbr[title]{text-decoration:underline dotted;text-underline-offset:3px;cursor:help}
+.bar-end{display:flex;align-items:center;gap:.6rem}
+.lang{display:flex;gap:2px;padding:2px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.lang a{display:block;padding:.28rem .65rem;border-radius:999px;text-decoration:none;color:var(--muted);font-size:.8rem;font-weight:700;letter-spacing:.05em;line-height:1.2}
+.lang a:hover{color:var(--ink);background:var(--primary-soft)}
+.lang a[aria-current]{background:var(--primary);color:var(--surface)}
+.tag-m{display:none}
+@media (max-width:400px){
+  .bar{gap:.5rem}
+  .brand{gap:.4rem}
+  .brand svg{width:40px;height:40px}
+  .bar-end{gap:.4rem}
+  .lang a{padding:.26rem .5rem}
+  .menu-btn{padding:.5rem .65rem}
+}
+@media (max-width:640px){
+  .wordmark .tag{display:none}
+  .tag-m{display:block;margin:-.35rem 0 .6rem;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;line-height:1.35}
+}
+.menu-btn{display:none;align-items:center;gap:.45rem;background:var(--primary-soft);color:var(--primary);border:0;border-radius:10px;padding:.5rem .8rem;font:inherit;font-weight:700;cursor:pointer}
+.menu-btn .burger path{transition:transform .2s,opacity .2s;transform-origin:12px 12px}
+.menu-btn[aria-expanded="true"] .l1{transform:translateY(5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] .l2{opacity:0}
+.menu-btn[aria-expanded="true"] .l3{transform:translateY(-5px) rotate(-45deg)}
+nav.main{border-top:1px solid var(--line)}
+nav.main ul{list-style:none;margin:0;padding:0}
+.nav-l{display:flex;align-items:stretch;gap:.1rem}
+.nav-l > li{position:relative}
+.nav-l > li > a,.grp-btn{display:flex;align-items:center;gap:.35rem;height:100%;padding:.5rem .7rem;background:none;border:0;font:inherit;font-size:.86rem;font-weight:600;color:var(--ink);text-decoration:none;cursor:pointer;position:relative}
+.nav-l > li > a b{font-weight:600}
+.nav-l > li > a::after,.grp-btn::after{content:"";position:absolute;left:.7rem;right:.7rem;bottom:-1px;height:2px;border-radius:3px 3px 0 0;background:var(--primary);transform:scaleX(0);transition:transform .2s}
+.nav-l > li > a:hover,.grp-btn:hover,.grp.open .grp-btn{color:var(--primary)}
+.nav-l > li > a[aria-current="page"],.grp.has-current .grp-btn{color:var(--primary)}
+.nav-l > li > a[aria-current="page"]::after,.grp.has-current .grp-btn::after{transform:scaleX(1)}
+.grp-btn .chev{transition:transform .2s;opacity:.7}
+.grp.open .grp-btn .chev{transform:rotate(180deg)}
+.drop{display:none;position:absolute;top:calc(100% + 4px);left:0;min-width:240px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 26px rgba(40,20,70,.12);padding:.3rem;z-index:20}
+.grp.open .drop{display:block;animation:dropIn .16s ease-out}
+@keyframes dropIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.drop a{display:grid;gap:0;padding:.4rem .6rem;border-radius:8px;text-decoration:none;border-left:3px solid transparent}
+.drop a b{color:var(--ink);font-size:.86rem;font-weight:700}
+.drop a span{color:var(--muted);font-size:.74rem;line-height:1.3}
+.drop a:hover{background:var(--primary-soft)}
+.drop a[aria-current="page"]{background:var(--primary-soft);border-left-color:var(--primary)}
+.drop a[aria-current="page"] b{color:var(--primary)}
+@media (max-width:900px){
+  .menu-btn{display:flex}
+  nav.main{display:none;padding:.2rem 0 .6rem}
+  nav.main.open{display:block;animation:dropIn .18s ease-out}
+  .nav-l{display:block}
+  .nav-l > li > a{padding:.4rem .6rem;border-radius:8px;font-size:.88rem}
+  .nav-l > li > a::after{display:none}
+  .nav-l > li > a[aria-current="page"]{background:var(--primary-soft)}
+  .grp{margin-top:.25rem}
+  .grp-btn{pointer-events:none;padding:.35rem .6rem .1rem;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)!important;font-weight:800}
+  .grp-btn::after,.grp-btn .chev{display:none}
+  .drop{display:block;position:static;min-width:0;border:0;box-shadow:none;padding:0;animation:none!important}
+  .drop ul{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .drop a{padding:.4rem .6rem}
+  .drop a b{font-size:.88rem;font-weight:600}
+  .drop a span{display:none}
+}
+@media (max-width:340px){ .drop ul{grid-template-columns:1fr} }
+@media (max-width:400px){ .menu-btn{padding:.55rem .6rem} .mb-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap} }
+@media print{nav.main{display:none!important}}
+@media (prefers-reduced-motion:reduce){.drop,.grp.open .drop,nav.main.open{animation:none}}
+
+
+/* Fotografias */
+.photo{margin:0;border-radius:22px;overflow:hidden;background:var(--primary-soft);box-shadow:0 12px 30px rgba(40,20,70,.14);position:relative}
+.photo::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);pointer-events:none}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-side{display:grid;gap:0;justify-items:center}
+.hero-side .hero-card{position:relative;z-index:1;width:100%}
+.view-head.has-photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,360px);column-gap:2.5rem;align-items:center;max-width:none}
+.view-head.has-photo > *{grid-column:1}
+.view-head.has-photo > .photo{grid-column:2;grid-row:1 / span 3}
+@media (max-width:760px){
+  .view-head.has-photo{grid-template-columns:1fr}
+  .view-head.has-photo > .photo{grid-column:1;grid-row:auto;order:-1;margin:0 0 .6rem}
+  .view-head.has-photo > .photo img{aspect-ratio:16/9}
+}
+@media print{.photo{display:none}}
+
+.banner{margin:-2rem calc(50% - 50vw) -6rem;height:clamp(190px,30vw,360px);overflow:hidden;position:relative;z-index:0}
+.banner img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;display:block}
+.banner::after{content:"";position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(rgba(247,245,250,0),var(--bg) 92%)}
+[data-view="inicio"] .hero{position:relative;z-index:1;align-items:start}
+[data-view="inicio"] .hero .view-head{padding-top:2.2rem}
+@media (max-width:820px){.banner{margin-bottom:-3.5rem}[data-view="inicio"] .hero .view-head{padding-top:1rem}}
+/* Vistas */
+main{padding-block:2rem 3rem}
+main:focus{outline:none}
+.view{display:grid;gap:2.5rem}
+.intro{display:grid;gap:.7rem;margin:0 0 1.2rem}
+.intro p{margin:0;text-wrap:pretty}
+.intro-1{font-family:var(--display);font-size:clamp(1.5rem,2.8vw,2.05rem);line-height:1.15;font-weight:700;letter-spacing:-.015em;color:var(--ink)}
+.intro-1 .hl{color:var(--primary);background:linear-gradient(transparent 62%,var(--primary-soft) 62%);padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.intro-2{font-size:clamp(1.1rem,1.8vw,1.25rem);line-height:1.5;color:var(--muted)}
+.intro-2 strong{color:var(--accent);font-weight:700}
+.view-head{display:grid;gap:.8rem;max-width:68ch}
+.eyebrow{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.lead{font-size:1.2rem;color:var(--muted)}
+section.block{display:grid;gap:1.1rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;display:grid;gap:.55rem;align-content:start;min-width:0}
+.card h3{font-size:1.1rem}
+.card ul{margin:0;padding-left:1.2rem;display:grid;gap:.3rem}
+.note{border-radius:var(--radius);padding:1rem 1.2rem;background:var(--primary-soft);display:grid;gap:.4rem;max-width:80ch}
+.note.warm{background:var(--accent-soft)}
+.note strong{font-family:var(--display)}
+
+/* Início */
+.hero{display:grid;gap:1.4rem;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center}
+@media (max-width:820px){.hero{grid-template-columns:1fr}}
+.hero p.lead{max-width:52ch}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
+.steps li{display:grid;grid-template-columns:auto 1fr;column-gap:.9rem;align-items:center;padding:.55rem 0;position:relative}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:21px;top:calc(50% + 22px);height:calc(100% - 44px);border-left:2px dotted var(--line)}
+.steps .ico{grid-row:span 2;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary)}
+.steps b{font-family:var(--display);font-size:clamp(1.7rem,3.2vw,2.1rem);line-height:1;color:var(--primary);letter-spacing:-.01em}
+.steps .muted{font-size:.95rem;line-height:1.35}
+.path-note{background:var(--accent-soft);border-radius:16px;padding:1rem 1.1rem .95rem;display:grid;gap:.6rem}
+.path-note .curve{width:100%;height:auto;display:block}
+.path-note p{margin:0;font-size:.95rem;line-height:1.45;color:var(--ink)}
+.hero-card{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:1.4rem;display:grid;gap:.9rem}
+.weight-line{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+.weight-line b{font-family:var(--display);font-size:2.4rem;color:var(--primary);font-variant-numeric:tabular-nums}
+.tiles{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.tile{display:grid;gap:.35rem;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;transition:border-color .15s, transform .15s}
+.tile:hover{border-color:var(--primary);transform:translateY(-2px)}
+.tile b{font-family:var(--display);font-size:1.08rem}
+.tile span{color:var(--muted);font-size:.95rem}
+.tile.urgent{border-color:var(--red);background:var(--red-soft)}
+
+/* Monitor */
+.monitor-wrap{display:grid;gap:1.2rem;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
+@media (max-width:820px){.monitor-wrap{grid-template-columns:1fr}}
+.monitor{background:var(--screen);border:10px solid #2B3836;border-radius:18px;padding:1rem;display:grid;gap:.6rem;color:#CFE3DF;font-family:var(--display)}
+.monitor .wave{height:46px;border-bottom:1px solid var(--screen-line);position:relative;overflow:hidden}
+.monitor .wave svg{position:absolute;inset:0;width:200%;height:100%;animation:scroll 4s linear infinite}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.monitor .wave svg{animation:none}}
+.readouts{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.readout{background:transparent;border:1px solid var(--screen-line);border-radius:10px;padding:.5rem .6rem;text-align:left;cursor:pointer;font:inherit;color:inherit;display:grid;gap:0}
+.readout:hover,.readout[aria-pressed="true"]{border-color:#7FA9A2;background:#13201E}
+.readout small{font-size:.75rem;letter-spacing:.06em;opacity:.85}
+.readout b{font-size:clamp(1.6rem,5vw,2.4rem);font-variant-numeric:tabular-nums;line-height:1.1}
+.readout.hr{color:var(--hr)} .readout.spo2{color:var(--spo2)} .readout.rr{color:var(--rr)}
+.monitor .wave .wl{position:absolute;left:.3rem;top:.15rem;z-index:1;font-size:.7rem;font-weight:700;letter-spacing:.04em;background:var(--screen);padding:0 .25rem;border-radius:4px}
+.w-hr .wl{color:#3EE07A}.w-spo2 .wl{color:#3FD3F0}.w-rr .wl{color:#F4D35E}
+.monitor .w-rr svg{animation-duration:8s}
+.monitor .wave{transition:opacity .25s}
+.monitor.focus .wave{opacity:.35}.monitor.focus .wave.on{opacity:1}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) 7.2rem;gap:.6rem;align-items:stretch}
+.mrow .wave{height:auto;min-height:58px;border-bottom:0;border-right:1px solid var(--screen-line)}
+.mrow .readout{align-content:center;text-align:right}
+@media (max-width:420px){.mrow{grid-template-columns:minmax(0,1fr) 5.6rem}}
+.monitor-hint{font-family:var(--body);font-size:.85rem;opacity:.8}
+.explain{min-height:100%}
+.equip{display:grid;gap:.55rem}
+.equip .icon{width:46px;height:46px;border-radius:12px;background:var(--primary-soft);display:grid;place-items:center;color:var(--primary)}
+.equip .calm{font-size:.95rem;background:var(--green-soft);border-radius:10px;padding:.5rem .7rem}
+
+/* Glossário */
+.search{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.search input{flex:1 1 260px;font:inherit;padding:.7rem .9rem;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.gloss{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));margin:0}
+.gloss div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;min-width:0}
+.gloss dt{font-family:var(--display);font-weight:700}
+.gloss dd{margin:.2rem 0 0;color:var(--ink)}
+.gloss .tag{font-size:.75rem;color:var(--muted);font-weight:400;margin-left:.3rem}
+
+/* Sinais do bebé */
+.cues{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+.cue-col{border-radius:var(--radius);padding:1.2rem;display:grid;gap:.6rem;align-content:start}
+.cue-col.stress{background:var(--amber-soft)} .cue-col.ok{background:var(--green-soft)}
+.cue-col h3{display:flex;gap:.5rem;align-items:center}
+.cue-col ul{margin:0;padding-left:1.2rem;display:grid;gap:.35rem}
+
+/* Tarefas */
+.tasks{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.tasks li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;display:grid;gap:.25rem}
+.tasks b{font-family:var(--display)}
+.tasks .lvl{font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.lvl.l1{color:var(--green)} .lvl.l2{color:var(--primary)} .lvl.l3{color:var(--accent)}
+
+/* Calculadora */
+.calc{display:grid;gap:1.2rem;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:start}
+@media (max-width:820px){.calc{grid-template-columns:1fr}}
+form.card label{font-weight:700;font-size:.95rem}
+.field{display:grid;gap:.3rem}
+.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:end}
+.row .field{flex:1 1 120px}
+input[type="date"],input[type="number"],select{font:inherit;padding:.6rem .7rem;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.btn{display:inline-flex;align-items:center;gap:.5rem;justify-content:center;font:inherit;font-weight:700;border:0;border-radius:12px;padding:.75rem 1.1rem;background:var(--primary);color:var(--primary-ink);cursor:pointer;text-decoration:none}
+.btn.ghost{background:var(--primary-soft);color:var(--primary)}
+.result{display:grid;gap:.9rem}
+.res-row{display:grid;gap:.15rem;padding-bottom:.8rem;border-bottom:1px solid var(--line)}
+.res-row:last-child{border-bottom:0;padding-bottom:0}
+.res-row small{color:var(--muted);font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:.75rem}
+.res-row b{font-family:var(--display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.res-row.main b{color:var(--primary);font-size:2rem}
+.example{font-size:.8rem;font-weight:700;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:.1rem .6rem;justify-self:start}
+.err{color:var(--red);font-weight:700}
+
+/* Diário */
+.diary{display:grid;gap:1.2rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+@media (max-width:820px){.diary{grid-template-columns:1fr}}
+.paper{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1.4rem;box-shadow:6px 6px 0 var(--primary-soft);display:grid;gap:.5rem;font-size:.95rem}
+.paper .line{border-bottom:1px dashed var(--line);padding-bottom:.35rem}
+.paper .line i{color:var(--primary);font-style:normal;font-weight:700}
+
+/* Emoções */
+.emotions{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.emotions details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.emotions summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:1.08rem;list-style-position:outside}
+.emotions details p{margin-top:.5rem}
+.emotions details p+p{margin-top:.5rem}
+.help{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+.help .card b.num{font-family:var(--display);font-size:1.5rem;color:var(--primary);user-select:all;font-variant-numeric:tabular-nums}
+
+/* Graduados */
+.story{display:grid;gap:.7rem}
+.story .photo{aspect-ratio:4/3;max-width:100%;border-radius:10px;background:repeating-linear-gradient(45deg,var(--primary-soft) 0 12px,var(--bg) 12px 24px);display:grid;place-items:center;color:var(--muted);font-size:.9rem;text-align:center;padding:1rem}
+.story .then-now{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{font-size:.85rem;border-radius:999px;padding:.15rem .7rem;background:var(--primary-soft);color:var(--primary);font-weight:700;font-variant-numeric:tabular-nums}
+.chip.now{background:var(--accent-soft);color:var(--accent)}
+
+/* Alta */
+.check-groups{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+.check-groups fieldset{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:1rem 1.1rem;margin:0;display:grid;gap:.45rem;align-content:start;min-width:0}
+.check-groups legend{font-family:var(--display);font-weight:700;font-size:1.08rem;padding:0 .3rem}
+.check-groups label{display:flex;gap:.6rem;align-items:flex-start;cursor:pointer}
+.check-groups input{margin-top:.35rem;width:1.1rem;height:1.1rem;accent-color:var(--primary);flex:none}
+.progress{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.progress .track{flex:1 1 200px;height:10px;border-radius:999px;background:var(--line);overflow:hidden}
+.progress .fill{height:100%;background:var(--primary);width:0;transition:width .3s}
+.progress b{font-variant-numeric:tabular-nums}
+.alert-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.alert{border-radius:var(--radius);padding:1.2rem;display:grid;gap:.6rem;align-content:start;border:2px solid}
+.alert ul{margin:0;padding-left:1.2rem;display:grid;gap:.35rem}
+.alert .who{font-family:var(--display);font-weight:700;font-size:1.3rem}
+.alert.red{background:var(--red-soft);border-color:var(--red)} .alert.red .who{color:var(--red)}
+.alert.amber{background:var(--amber-soft);border-color:var(--amber)} .alert.amber .who{color:var(--amber)}
+.alert.green{background:var(--green-soft);border-color:var(--green)} .alert.green .who{color:var(--green)}
+
+/* FAQ */
+.faq{display:grid;gap:.6rem;max-width:80ch}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:700}
+.faq details > div{margin-top:.6rem;display:grid;gap:.5rem}
+
+/* Rodapé */
+footer.site{border-top:1px solid var(--line);background:var(--surface);padding-block:1.5rem;font-size:.8rem;line-height:1.5;color:var(--muted)}
+footer .cols{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+footer h3{font-size:.85rem;color:var(--ink);margin-bottom:.2rem}
+footer .legal{margin-top:1.1rem;padding-top:.8rem;border-top:1px solid var(--line);display:grid;gap:.2rem;font-size:.75rem}
+.sources{margin:0;padding-left:1.2rem;display:grid;gap:.4rem}
+
+/* Movimento e acabamento */
+@keyframes viewIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.view:not([hidden]){animation:viewIn .35s ease-out}
+.js-reveal .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease-out,transform .5s ease-out}
+.js-reveal .reveal.in{opacity:1;transform:none}
+.card,.tile,.hero-card{transition:border-color .2s,transform .2s,box-shadow .2s}
+.card:hover,.tile:hover{border-color:color-mix(in srgb,var(--primary) 45%,var(--line));box-shadow:0 10px 28px -14px color-mix(in srgb,var(--primary) 40%,transparent);transform:translateY(-2px)}
+.btn{transition:transform .15s,box-shadow .2s,filter .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px -10px var(--primary)}
+nav.main a{transition:color .15s,background .15s}
+details summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"";flex:none;width:.6rem;height:.6rem;border-right:2.5px solid var(--primary);border-bottom:2.5px solid var(--primary);transform:rotate(45deg) translateY(-2px);transition:transform .25s}
+details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+details{transition:border-color .2s,background .2s}
+details[open]{border-color:color-mix(in srgb,var(--primary) 40%,var(--line))}
+details:hover{border-color:color-mix(in srgb,var(--primary) 40%,var(--line))}
+details[open] > :not(summary){animation:viewIn .3s ease-out}
+.grid:not(.two) > .card:last-child:nth-child(3n+1){grid-column:1/-1}
+@media (max-width:1000px){.grid:not(.two) > .card:last-child:nth-child(3n+1){grid-column:auto}}
+.story-soon{display:flex;gap:1.2rem;align-items:center;padding:1.6rem 1.5rem;border-radius:22px;background:linear-gradient(135deg,var(--primary-soft),var(--accent-soft));border:1px solid var(--line)}
+.story-soon h2{font-size:clamp(1.3rem,2.4vw,1.6rem);margin-bottom:.3rem}
+.story-soon p{margin:0;color:var(--muted);max-width:60ch}
+.story-soon svg{flex:none;animation:beat 2.4s ease-in-out infinite}
+@keyframes beat{0%,60%,100%{transform:scale(1)}20%{transform:scale(1.08)}40%{transform:scale(.97)}}
+.to-top{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:8;width:46px;height:46px;border-radius:50%;border:0;background:var(--primary);color:var(--primary-ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 22px -8px rgba(0,0,0,.45);transition:opacity .2s,transform .2s}
+.to-top:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js-reveal .reveal{opacity:1;transform:none}}
+@media print{
+  header.site,footer,.to-top,.skip,.lang,.btn,.row,#chkReset{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  .card,details,.note{break-inside:avoid;box-shadow:none}
+  details > :not(summary){display:block!important}
+  .view:not([hidden]){animation:none}
+  .reveal{opacity:1!important;transform:none!important}
+  a{color:#000;text-decoration:none}
+}
+
+/* Logótipo animado: traçado a correr como num monitor e coração a bater */
+.logo .heart{transform-origin:17px 18px;transform-box:view-box;animation:hb 1.6s ease-in-out infinite}
+.logo .trace-base{opacity:.28}
+.logo .trace{stroke-dasharray:32 200;stroke-dashoffset:32;animation:sweep 1.6s linear infinite}
+@keyframes sweep{to{stroke-dashoffset:-100}}
+@keyframes hb{0%,100%{transform:scale(1)}38%{transform:scale(1)}46%{transform:scale(1.07)}54%{transform:scale(.98)}62%{transform:scale(1.04)}72%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.logo .trace-base{opacity:1}.logo .trace{display:none}}
+
+/* Ícones dos aparelhos em movimento */
+.equip .icon svg *{transform-box:fill-box}
+.a-dome{transform-origin:50% 100%;animation:a-dome 3.2s ease-in-out infinite}
+@keyframes a-dome{50%{transform:scaleY(1.08)}}
+.a-warm{animation:a-fade 3.2s ease-in-out infinite;color:var(--accent);stroke:var(--accent)}
+.a-heat{stroke:var(--accent);stroke-dasharray:3 3;animation:a-down 1s linear infinite}
+.a-d2{animation-duration:1.3s}
+@keyframes a-down{to{stroke-dashoffset:-6}}
+.a-trace{stroke:var(--accent);stroke-dasharray:28 200;stroke-dashoffset:28;animation:a-sweep 1.8s linear infinite}
+@keyframes a-sweep{to{stroke-dashoffset:-100}}
+.a-flow{stroke-dasharray:2.5 2.5;animation:a-down 1.1s linear infinite}
+.a-flow2{stroke:var(--accent);stroke-dasharray:3 4;animation:a-down2 1.4s linear infinite}
+@keyframes a-down2{to{stroke-dashoffset:-7}}
+.a-breath{transform-origin:50% 50%;animation:a-breath 2.6s ease-in-out infinite}
+@keyframes a-breath{50%{transform:scaleY(.55)}}
+.a-puff{transform-origin:50% 50%;animation:a-puff 2.2s ease-in-out infinite}
+@keyframes a-puff{50%{transform:scale(1.07)}}
+.a-air{stroke:var(--accent);animation:a-air 1.6s ease-in-out infinite}
+@keyframes a-air{0%{opacity:0;transform:translateY(-2px)}40%{opacity:1}100%{opacity:0;transform:translateY(2px)}}
+.a-fill{transform-origin:0 50%;stroke:var(--accent);animation:a-fill 3s ease-in-out infinite}
+@keyframes a-fill{0%{transform:scaleX(.15)}80%,100%{transform:scaleX(1)}}
+.a-drop{stroke:var(--accent);stroke-dasharray:2 3;animation:a-down 1.2s linear infinite}
+.a-light{stroke:#3B82F6;animation:a-fade 1.8s ease-in-out infinite}
+@keyframes a-fade{50%{opacity:.35}}
+.a-merc{stroke:var(--accent);transform-origin:50% 100%;animation:a-merc 3s ease-in-out infinite}
+@keyframes a-merc{0%,100%{transform:scaleY(.3)}60%{transform:scaleY(1)}}
+.a-cuff{transform-origin:50% 50%;animation:a-cuff 2.8s ease-in-out infinite}
+@keyframes a-cuff{0%,100%{transform:scale(1)}45%{transform:scale(1.12,1.25)}60%{transform:scale(1.1,1.2)}}
+.card.equip:hover .icon{background:color-mix(in srgb,var(--primary) 18%,var(--primary-soft))}
+@media (prefers-reduced-motion:reduce){.a-trace,.a-air{display:none}}
+
+/* Cadeira auto */
+.golden{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+@media (max-width:600px){.gold{padding:.8rem .85rem}.gold .gi{width:40px;height:40px}}
+.gold{display:grid;gap:.25rem;padding:1rem 1.1rem;border-radius:var(--radius);background:var(--primary-soft)}
+.gold .gi{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--primary);margin-bottom:.35rem}
+.gold b{font-family:var(--display);font-size:1.1rem}
+.gold span:last-child{color:var(--muted);font-size:.95rem}
+ul.ticks{list-style:none;padding-left:0}
+ul.ticks li{position:relative;padding-left:1.6rem}
+ul.ticks li::before{content:"";position:absolute;left:.1rem;top:.45em;width:.8rem;height:.45rem;border-left:2.5px solid var(--primary);border-bottom:2.5px solid var(--primary);transform:rotate(-45deg)}
+ol.tl{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:tl;max-width:80ch}
+ol.tl li{counter-increment:tl;position:relative;display:grid;gap:.2rem;padding:0 0 1.2rem 3.2rem}
+ol.tl li::before{content:counter(tl);position:absolute;left:0;top:0;width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;background:var(--primary);color:var(--primary-ink);font-family:var(--display);font-weight:700}
+ol.tl li:not(:last-child)::after{content:"";position:absolute;left:1.05rem;top:2.4rem;bottom:.2rem;border-left:2px dotted var(--line)}
+ol.tl b{font-family:var(--display);font-size:1.08rem;padding-top:.2rem}
+fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
+</style>
+
+</head>
+<body>
+<a class="skip" href="#conteudo">Skip to content</a>
+<header class="site" data-lang="en">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="#inicio" aria-label="NeoBond, home">
+        <svg class="logo" width="56" height="56" viewBox="0 0 34 34" aria-hidden="true"><path class="heart" d="M17 29C6.5 21.5 3.5 15.5 6.2 10.6 8.8 6 14.3 6.3 17 10.4 19.7 6.3 25.2 6 27.8 10.6 30.5 15.5 27.5 21.5 17 29Z" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="1.8" stroke-linejoin="round"/><path class="trace-base" d="M4 17.5h7.5l2-4 3 7 2.2-5 1.6 2H30" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path class="trace" pathLength="100" d="M4 17.5h7.5l2-4 3 7 2.2-5 1.6 2H30" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="wordmark"><span class="wm"><span class="neo">Neo</span><span class="bond">Bond</span></span><span class="tag">Together in the Neonatal Intensive Care Unit (NICU)</span></span>
+      </a>
+      <div class="bar-end">
+        <nav class="lang" aria-label="Language / Língua"><a href="index.html" lang="pt-PT" hreflang="pt-PT" title="Português" data-lang-go="pt">PT</a><a href="en.html" lang="en" hreflang="en" title="English" data-lang-go="en" aria-current="true">EN</a></nav>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav"><svg class="burger" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg><span class="mb-t">Menu</span></button>
+      </div>
+    </div>
+    <p class="tag-m" aria-hidden="true">Together in the Neonatal Intensive Care Unit (NICU)</p>
+    <nav class="main" id="nav" aria-label="Sections">
+      <ul class="nav-l"><li class="solo"><a href="#inicio"><b>Home</b></a></li><li class="grp"><button class="grp-btn" type="button" aria-expanded="false">In the NICU<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="drop"><ul><li><a href="#unidade"><b>The Unit</b><span>Rules, routines and frequently asked questions</span></a></li><li><a href="#tradutor"><b><abbr title="Neonatal Intensive Care Unit">NICU</abbr> Translator</b><span>The equipment and the monitor, explained</span></a></li><li><a href="#glossario"><b>Glossary</b><span>The words you will hear</span></a></li></ul></div></li><li class="grp"><button class="grp-btn" type="button" aria-expanded="false">You and your baby<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="drop"><ul><li><a href="#pais"><b>Your role</b><span>How to take part in your baby's care</span></a></li><li><a href="#emocoes"><b>Emotions and family</b><span>What you feel and how to look after yourselves</span></a></li><li><a href="#ferramentas"><b>Diary and calculator</b><span>Recording the journey and corrected age</span></a></li></ul></div></li><li class="grp"><button class="grp-btn" type="button" aria-expanded="false">On the way home<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="drop"><ul><li><a href="#alta"><b>Going home</b><span>Preparing for discharge and warning signs</span></a></li><li><a href="#cadeira"><b>Car seat</b><span>The first car journey</span></a></li><li><a href="#graduados"><b>Graduates</b><span>Stories from families who have been here</span></a></li></ul></div></li><li class="solo"><a href="#sobre"><b>Credits</b></a></li></ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo" class="wrap" tabindex="-1">
+
+<!-- ============ INÍCIO ============ -->
+<section class="view" data-view="inicio" aria-labelledby="t-inicio">
+  <figure class="banner"><img src="fotos/inicio-largo.jpg" alt="A mother and a child sleeping side by side in the light from a window"></figure>
+  <div class="hero">
+    <div class="view-head">
+      <div class="intro" id="t-inicio">
+        <h1 class="intro-1">Some babies are <span class="hl">in a hurry to arrive</span>. Others are born right on time but need a little extra help.</h1>
+        <p class="intro-2">And some parents, from one day to the next, need answers, calm and company. <strong>This space is for you.</strong></p>
+      </div>
+      <p class="lead">In these units, every family is welcomed, every emotion is acknowledged and every small step is celebrated.</p>
+      <div class="row">
+        <a class="btn" href="#tradutor">Understand the equipment</a>
+        <a class="btn ghost" href="#pais">What can I do today?</a>
+      </div>
+    </div>
+    <div class="hero-side"><aside class="hero-card" aria-label="Measuring progress">
+      <span class="eyebrow">In the <abbr title="Neonatal Intensive Care Unit">NICU</abbr>, progress is measured like this</span>
+      <ol class="steps">
+        <li><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20h14l-2-11H7z"/><circle cx="12" cy="6" r="2.2"/><path d="M10 14l2-2"/></svg></span><b>+20 g</b><span class="muted">in one day is a victory</span></li>
+        <li><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></span><b>32+4</b><span class="muted">read as "32 weeks and 4 days"</span></li>
+        <li><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L12 16.5 6.7 19.3l1.1-5.9L3.4 9.3l6-.8z"/></svg></span><b>1.º</b><span class="muted">kangaroo care, bath, feed: every first time counts</span></li>
+      </ol>
+      <div class="path-note">
+        <svg class="curve" viewBox="0 0 300 64" aria-hidden="true"><path d="M6 56 C35 54 55 46 80 38 S115 30 128 36 S150 50 160 50 S185 40 210 28 S265 10 294 8" fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round"/><circle cx="160" cy="50" r="5" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="3"/><circle cx="294" cy="8" r="5.5" fill="var(--primary)"/></svg>
+        <p>There are good days and harder days. Setbacks are part of the journey for many babies and do not mean that you did anything wrong.</p>
+      </div>
+    </aside></div>
+  </div>
+
+  <section class="block" aria-labelledby="t-mapa">
+    <h2 id="t-mapa">Where to start</h2>
+    <div class="tiles">
+      <a class="tile" href="#unidade"><b>Rules and frequently asked questions</b><span>Handwashing, visits and who is who in the team.</span></a>
+      <a class="tile" href="#pais"><b>Your role</b><span>Kangaroo Care, breast milk, the care you can help with and how to read your baby's cues.</span></a>
+      <a class="tile" href="#emocoes"><b>Emotions and family</b><span>Guilt, fear, tiredness, siblings at home and support for couples.</span></a>
+      <a class="tile" href="#ferramentas"><b>Diary and calculator</b><span>Printable diary and corrected age calculator.</span></a>
+      <a class="tile" href="#tradutor"><b>The <abbr title="Neonatal Intensive Care Unit">NICU</abbr> Translator</b><span>What each piece of equipment does and why the monitor beeps.</span></a>
+      <a class="tile" href="#glossario"><b>Glossary</b><span>Medical terms explained in plain language.</span></a>
+      <a class="tile" href="#graduados"><b>Graduates' Corner</b><span>Stories of babies who spent time in the <abbr title="Neonatal Intensive Care Unit">NICU</abbr>.</span></a>
+      <a class="tile" href="#alta"><b>Going home</b><span>Discharge checklist, care at home and safe sleep.</span></a>
+      <a class="tile" href="#cadeira"><b>Car seat</b><span>Choosing, fitting and adjusting the seat, and the car seat test.</span></a>
+      <a class="tile urgent" href="#sinais"><b>Warning signs</b><span>When to stay calm, when to go to the emergency department and when to call 112.</span></a>
+    </div>
+  </section>
+
+  <div class="note warm">
+    <strong>The content of this site does not replace the guidance and teaching of your baby's care team.</strong>
+    <p>Every baby is different. If anything here seems different from what you were told on the unit, follow the advice of the team who knows your child, and always ask. No question is out of place in the <abbr title="Neonatal Intensive Care Unit">NICU</abbr>.</p>
+  </div>
+</section>
+
+<!-- ============ UNIDADE ============ -->
+<section class="view" data-view="unidade" aria-labelledby="t-unidade" hidden>
+  <div class="view-head has-photo">
+    <span class="eyebrow">The Unit</span>
+    <h1 id="t-unidade">Unit rules and frequently asked questions</h1>
+    <p class="lead">The rules of a <abbr title="Neonatal Intensive Care Unit">NICU</abbr> exist to protect babies whose immune system is still immature. Some vary from hospital to hospital.</p>
+  <figure class="photo"><img src="fotos/unidade.jpg" alt="The hand of a baby in hospital, resting on a sheet" loading="lazy" decoding="async" style="object-position:30% 60%"></figure></div>
+
+  <section class="block" aria-labelledby="t-regras">
+    <h2 id="t-regras">The essentials for every visit</h2>
+    <div class="grid">
+      <div class="card"><h3>Clean hands, always</h3><ul><li>Remove rings, bracelets and watches. Keep nails short and free of varnish or gel.</li><li>Wash your hands and forearms up to the elbows when you enter the unit. Do not rush it, because that defeats the purpose of hand hygiene.</li><li>Disinfect your hands with the alcohol rub before and after touching your baby, and whenever you touch your phone, face or hair.</li></ul></div>
+      <div class="card"><h3>If you are unwell</h3><ul><li>Fever, cough, cold, diarrhoea, vomiting or a cold sore: tell the team before you come in.</li><li>Often you can still be with your baby wearing a mask and taking extra care. The team will tell you how.</li></ul></div>
+      <div class="card"><h3>A calm environment</h3><ul><li>Speak quietly and put your phone on silent.</li><li>Do not put objects on top of the incubator: the noise and vibration reach the baby.</li><li>Soft light and protected sleep help the brain to develop.</li></ul></div>
+      <div class="card"><h3>Privacy</h3><ul><li>You can photograph and film your baby, without using the flash.</li><li>Do not photograph other babies, families, screens or staff without permission.</li><li>Each baby's clinical information is for their parents only.</li></ul></div>
+      <div class="card"><h3>Parents' presence</h3><ul><li>Parents are part of the team, not visitors. In most <abbr title="Neonatal Intensive Care Unit">NICU</abbr>s, parents have access 24 hours a day.</li><li>You may be asked to leave during some procedures or emergencies. It is not a lack of trust: it allows the team to focus fully on the new situation without "distractions". You will be let back in as soon as possible.</li><li>The team will tell you about the unit's times and rules whenever needed.</li></ul></div>
+      <div class="card"><h3>Other visitors</h3><ul><li>Grandparents, siblings and other relatives may be allowed in, according to the unit's policy.</li><li>Visitors must be healthy and up to date with their vaccinations.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-equipa">
+    <h2 id="t-equipa">Who is who in the team</h2>
+    <div class="grid">
+      <div class="card"><h3>Nurses</h3><p>They are with your baby 24 hours a day. They are the ones who will teach you how to care for your baby, and you can ask them anything, at any time. On every shift there is a nurse responsible for your child.</p></div>
+      <div class="card"><h3>Neonatologists</h3><p>Paediatricians who specialise in newborn babies. They decide on treatment and give clinical information to parents.</p></div>
+      <div class="card"><h3>Other professionals</h3><p>Depending on your baby's needs: physiotherapist, speech and language therapist, dietitian, psychologist, social worker, pharmacist and doctors from other specialties (ophthalmology, cardiology, surgery).</p></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-faq">
+    <h2 id="t-faq">Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>Can I touch my baby?</summary><div><p>Almost always, yes. For very premature babies, the most calming touch is still and enfolding: one hand cupping the head and the other on the feet, or holding the bent legs close to the body. Stroking and moving touch can be too stimulating for their immature skin and nervous system. Ask the nurse caring for your baby to show you.</p></div></details>
+      <details><summary>When can I hold my baby?</summary><div><p>Many babies, even on a ventilator or with catheters, can have kangaroo care as soon as they are stable. The decision is made with the team every day. You can say that you would like to, or it may be offered to you. The team will plan care so that it can happen.</p></div></details>
+      <details><summary>Why has my baby lost weight?</summary><div><p>All newborn babies lose weight in the first few days, mostly water. In premature babies this loss can be greater. Birth weight is usually regained within the first two to three weeks, depending on gestational age and health.</p></div></details>
+      <details><summary>When will my baby be able to breastfeed?</summary><div><p>The coordination between sucking, swallowing and breathing matures at around 32 to 34 weeks. Before that, the baby is fed milk through a tube. Your baby can start earlier with non-nutritive sucking at the breast after the milk has been expressed, which stimulates milk production and practises sucking. Every baby has their own pace.</p></div></details>
+      <details><summary>Why is my baby under a blue light with their eyes covered?</summary><div><p>Your baby is having a treatment called phototherapy, which treats jaundice (yellow skin). The light helps the body get rid of bilirubin. The eyes are protected and the nappy is kept small so that as much skin as possible is exposed. It is a common treatment and usually lasts only a few days. It can often be paused for short periods, for example for a feed.</p></div></details>
+      <details><summary>Can I phone the unit in the middle of the night?</summary><div><p>Yes. If you are at home and need to know how your child is, call. More detailed clinical news is usually given in person.</p></div></details>
+      <details><summary>How long will my baby stay in hospital?</summary><div><p>It depends on the reason for admission and on how your baby progresses. Many premature babies go home close to their due date, once they breathe without support, keep their temperature, feed on their own and gain weight. Use this only as a general idea: the team will give you more precise estimates as your baby grows.</p></div></details>
+      <details><summary>Can siblings visit?</summary><div><p>It depends on the unit's rules. If they can, they must be healthy and up to date with their vaccinations. See the tips on <a href="#emocoes">preparing siblings</a>.</p></div></details>
+      <details><summary>Am I entitled to leave or support while my baby is in hospital?</summary><div><p>In Portugal, parental leave has specific rules when a newborn is admitted to hospital or is born prematurely. Speak to the unit's social worker and check with <a href="https://www.seg-social.pt" target="_blank" rel="noopener">Social Security (Segurança Social)</a> what applies to your situation.</p></div></details>
+    </div>
+  </section>
+</section>
+
+<!-- ============ PAIS ============ -->
+<section class="view" data-view="pais" aria-labelledby="t-pais" hidden>
+  <div class="view-head has-photo">
+    <span class="eyebrow">Your role</span>
+    <h1 id="t-pais">Your child</h1>
+    <p class="lead">In the <abbr title="Neonatal Intensive Care Unit">NICU</abbr> we talk about "family-centred care": the team treats the illness, and you are your child's main carers. Nobody knows your smell, your voice and your touch better than your baby does.</p>
+  <figure class="photo"><img src="fotos/pais.jpg" alt="A baby sleeping skin to skin on a parent's chest" loading="lazy" decoding="async" style="object-position:55% 45%"></figure></div>
+
+  <section class="block" id="canguru" aria-labelledby="t-canguru">
+    <h2 id="t-canguru">Kangaroo Care guide</h2>
+    <div class="grid two">
+      <div class="card"><h3>What it is</h3><p>Your baby, wearing only a nappy (and a hat, if very small), lies on their tummy on your bare chest, between the breasts, covered by a blanket or your clothes. Both mother and father can do it.</p><p>The World Health Organization recommends skin-to-skin contact for premature and low birth weight babies, starting as early as possible and for as long as possible.</p></div>
+      <div class="card"><h3>What it does for your baby</h3><ul><li>Helps keep temperature, heart rate and breathing more stable.</li><li>Promotes deep sleep, which is important for brain development.</li><li>Reduces stress and pain during small procedures.</li><li>Supports breastfeeding and milk production.</li><li>Is linked to fewer serious infections and better survival in low birth weight babies.</li></ul></div>
+      <div class="card"><h3>What it does for you</h3><ul><li>Strengthens bonding and your confidence as parents.</li><li>Helps lower anxiety and is linked to fewer depressive symptoms in mothers.</li><li>Many parents say it is the first moment they truly feel like parents.</li></ul></div>
+      <div class="card"><h3>How to prepare</h3><ul><li>Go to the toilet, eat and drink some water first: ideally you should stay for at least an hour, because the transfer to your chest tires the baby.</li><li>Wear clothes that open at the front, and take off your bra or wear one designed for kangaroo care.</li><li>Clean skin, with no perfume or scented creams. Do not smoke beforehand.</li><li>Phone on silent. Ask for a comfortable chair and a footstool.</li><li>The baby is moved to you with the nurse's help, especially if there are tubes or catheters.</li></ul></div>
+      <div class="card"><h3>During kangaroo care</h3><ul><li>Your baby is upright, with the head turned to one side and tilted slightly back, so that the nose and mouth are clear.</li><li>Arms and legs bent, like a little frog. Covered up to the back.</li><li>Talk softly, sing, or simply rest. You can doze, as long as the baby is well secured and the team knows.</li><li>If you feel unwell, too hot or anxious, say so: you can stop at any time.</li></ul></div>
+      <div class="card"><h3>What if my baby cannot come out of the incubator yet?</h3><p>Use containment holding: one hand cupping the head and the other on the feet or bottom, without moving. Leave your scented cloth near your baby's face. Talk to your baby. All of this counts too.</p></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-leite">
+    <h2 id="t-leite">Breast milk: the "medicine" only a mother can give</h2>
+    <div class="grid">
+      <div class="card"><h3>Start early</h3><p>Start expressing milk as soon as possible after the birth, ideally within the first few hours. The first drops of colostrum are precious: collect them in a syringe and give them to the team.</p></div>
+      <div class="card"><h3>Express often</h3><p>Express 8 or more times in 24 hours, including at least once during the night, when the milk-making hormone is highest. Expressing next to your baby, after kangaroo care or while looking at a photo of your baby helps the milk flow.</p></div>
+      <div class="card"><h3>Storing and transporting</h3><p>Use suitable containers, which the unit can often provide. Label them with the baby's name and the date and time of expression. Keep the milk in the fridge and carry it in a cool bag with ice packs. A nurse will explain how to do this.</p></div>
+      <div class="card"><h3>No guilt</h3><p>Some mothers produce little milk, cannot breastfeed or decide not to. A suitable formula milk makes sure the baby is well fed. Ask the team for help.</p></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-hoje">
+    <h2 id="t-hoje">"What can I do for my baby today?"</h2>
+    <p class="muted prose">Start with the first ones and move on with a nurse by your side. What is possible changes from day to day, depending on how your baby is.</p>
+    <ul class="tasks">
+      <li><span class="lvl l1">From day one</span><b>Say hello before touching</b><span>Speak softly and wait a few seconds before opening the portholes. Your baby learns that someone familiar is coming.</span></li>
+      <li><span class="lvl l1">From day one</span><b>Containment holding</b><span>Still hands cupping the head and feet. Helps calm the baby, especially after a procedure.</span></li>
+      <li><span class="lvl l1">From day one</span><b>Read, sing or tell your baby about your day</b><span>In a soft voice. Parents' voices are the sounds your baby already knows from the womb.</span></li>
+      <li><span class="lvl l1">From day one</span><b>Leave your scent</b><span>A cotton cloth worn against your skin, placed near your baby's face. Check with the team first.</span></li>
+      <li><span class="lvl l1">From day one</span><b>Mouth care with colostrum</b><span>A few drops of the mother's milk on the inside of the cheeks, with a swab, if the team does this on the unit.</span></li>
+      <li><span class="lvl l2">With the nurse</span><b>Hold your baby during procedures</b><span>During a heel prick or suctioning, your hands containing the baby reduce pain.</span></li>
+      <li><span class="lvl l2">With the nurse</span><b>Change the nappy through the portholes</b></li>
+      <li><span class="lvl l2">With the nurse</span><b>Take the temperature</b><span>Under the arm, with the unit's thermometer.</span></li>
+      <li><span class="lvl l2">With the nurse</span><b>Eye and face care</b><span>With gauze and saline.</span></li>
+      <li><span class="lvl l2">With the nurse</span><b>Give milk through the tube</b><span>Hold the syringe and let the milk flow down slowly by gravity, with the baby in your arms or doing non-nutritive sucking.</span></li>
+      <li><span class="lvl l3">When your baby is more stable</span><b>Kangaroo care</b><span>At least one hour at a time, as often as possible.</span></li>
+      <li><span class="lvl l3">When your baby is more stable</span><b>First breastfeeds and bottle feeds</b><span>Following your baby's readiness cues, without rushing and without counting millilitres.</span></li>
+      <li><span class="lvl l3">When your baby is more stable</span><b>Bath, dressing and weighing</b><span>Care at home starts here, with the team helping you.</span></li>
+      <li><span class="lvl l1">Every day</span><b>Be there for the medical round</b><span>Bring your questions written down. You are part of the decisions.</span></li>
+      <li><span class="lvl l1">Every day</span><b>Record a victory</b><span>In the <a href="#ferramentas"><abbr title="Neonatal Intensive Care Unit">NICU</abbr> Diary</a>. On bad days, it helps to remember how far you have come.</span></li>
+      <li><span class="lvl l1">Every day</span><b>Look after yourselves</b><span>Eating, sleeping and going home to rest is also caring for your baby.</span></li>
+    </ul>
+  </section>
+
+  <section class="block" aria-labelledby="t-sinais-bebe">
+    <h2 id="t-sinais-bebe">Reading your baby's cues</h2>
+    <p class="prose">Premature babies do not communicate like full-term babies yet, but they do communicate. With their body, colour and breathing, they tell you "I'm fine, keep going" or "I need a break".</p>
+    <div class="cues">
+      <div class="cue-col stress"><h3>Stress cues: "I need a break"</h3><ul><li>Open hand in a "stop" sign, with fingers spread wide</li><li>Repeated yawning, hiccups or sneezing</li><li>Looking away, eyes squeezed shut or a fixed stare</li><li>Frowning, grimacing, crying</li><li>Arms and legs stiff and straight, arched back</li><li>Floppy body with no muscle tone</li><li>Tremors or startles</li><li>Pale, grey, mottled or bluish colour</li><li>Irregular breathing, drops in oxygen saturation or heart rate</li><li>Spitting up or straining during care</li></ul></div>
+      <div class="cue-col ok"><h3>Signs of wellbeing: "I'm ready"</h3><ul><li>Pink, stable colour</li><li>Regular breathing</li><li>Arms and legs bent and relaxed</li><li>Hands near the face or mouth, or together</li><li>Holding your finger</li><li>Rooting and sucking movements</li><li>Alert gaze and relaxed face</li><li>Calm sleep after care</li></ul></div>
+    </div>
+    <div class="note"><strong>Seeing stress cues? Take a break.</strong><p>Stop what you are doing, keep your hands still to contain your baby and wait for them to recover. Dimming the light and reducing noise also helps. Start again once your baby has settled. Nobody gets it right every time: in time, you will read your child's cues better than anyone.</p></div>
+  </section>
+</section>
+
+<!-- ============ EMOÇÕES ============ -->
+<section class="view" data-view="emocoes" aria-labelledby="t-emo" hidden>
+  <div class="view-head has-photo">
+    <span class="eyebrow">Emotions and family</span>
+    <h1 id="t-emo">The Emotional Rollercoaster</h1>
+    <p class="lead">One day everything is fine, the next there is a setback. It is normal to feel strong and contradictory things, sometimes within the same hour. Nothing you feel makes you worse parents.</p>
+  <figure class="photo"><img src="fotos/emocoes.jpg" alt="An adult's hands gently holding a baby's feet" loading="lazy" decoding="async" style="object-position:50% 55%"></figure></div>
+
+  <section class="block" aria-labelledby="t-sentir">
+    <h2 id="t-sentir">"Is it normal to feel this?"</h2>
+    <div class="emotions">
+      <details><summary>Guilt</summary><p>"If only I had rested more…", "My body failed." Many mothers of premature babies feel this. In the vast majority of cases, a premature birth has no cause the mother could have prevented.</p><p>Talking about guilt out loud, with your partner or with the team, helps to lighten it.</p></details>
+      <details><summary>Fear of touching</summary><p>Your baby looks so small and fragile, surrounded by wires. It is very common to be afraid of hurting them or "breaking" something. Ask the nurse to guide your hands the first few times. Babies need your touch, and you will gain confidence faster than you think.</p></details>
+      <details><summary>"I don't feel like a mother / father"</summary><p>There was no first cuddle straight after birth, your baby is behind an acrylic wall and other people are doing the care. It is natural for bonding to take time or to feel different from what you imagined. Bonding grows little by little, one care at a time, one kangaroo session at a time.</p></details>
+      <details><summary>Anxiety and constant alertness</summary><p>Hearing alarms at home, waking with a start, seeing the phone ring and feeling a chill. Your body is on alert. Breathing slowly, getting some fresh air and talking to someone help to ease the tension.</p></details>
+      <details><summary>Sadness and grief</summary><p>For the pregnancy that ended too soon, for the birth that was not as you dreamed, for the photos holding your baby that did not happen. It is legitimate to feel sad even when your baby is doing well.</p></details>
+      <details><summary>Anger and envy</summary><p>Anger at the situation, at the team, at your partner, at yourselves. Envy of those who had a full-term baby, or of the baby next door who went home first. These are human emotions. There is no need to be ashamed of them.</p></details>
+      <details><summary>Extreme tiredness</summary><p>Travelling, expressing milk every 3 hours, sleepless nights, work and other children. The tiredness is real and it builds up. Resting is not abandoning your baby.</p></details>
+      <details><summary>Joy and guilt at the same time</summary><p>Laughing at a joke, enjoying a good dinner, going home to sleep and feeling guilty about it. The good moments give you the strength to keep going.</p></details>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-cuidar">
+    <h2 id="t-cuidar">Small things that help</h2>
+    <div class="grid">
+      <div class="card"><h3>For your body</h3><ul><li>Eat proper meals and drink water.</li><li>Sleep at home whenever possible. The team is only a phone call away: call if you need to.</li><li>Walk for 10 minutes outdoors.</li></ul></div>
+      <div class="card"><h3>For your mind</h3><ul><li>Keep the diary, including how you feel.</li><li>Talk to other parents who have been through the same situation.</li><li>Limit searching the internet and bring your questions to the team.</li></ul></div>
+      <div class="card"><h3>For others</h3><ul><li>Choose one person to share news with family and friends.</li><li>Accept practical help: meals, laundry, lifts, looking after siblings.</li><li>Say "not now" to visits and messages when you have no energy.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-ajuda">
+    <h2 id="t-ajuda">When to ask for professional help</h2>
+    <p class="prose">Depression and anxiety after birth are common in parents of babies in hospital, and they also affect fathers. Ask the team for help, and you can see the unit's psychologist, if:</p>
+    <div class="grid">
+      <div class="card"><ul><li>You feel sad, empty or hopeless almost every day.</li><li>You no longer enjoy things.</li><li>You cannot sleep, even when you have the chance.</li></ul></div>
+      <div class="card"><ul><li>You have panic attacks or anxiety that stops you from functioning.</li><li>You relive the birth or the hospital stay in images and nightmares.</li><li>You feel you cannot look after yourselves or your baby.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-irmaos">
+    <h2 id="t-irmaos">Siblings at home</h2>
+    <div class="grid">
+      <div class="card"><h3>Tell the truth, in a way that suits their age</h3><p>"Your little brother was born too early and is growing in a special hospital, with doctors and nurses helping." Simple, truthful answers are less frightening than silence. Children can tell when something is going on.</p></div>
+      <div class="card"><h3>Involve them</h3><ul><li>Show photos and videos of the baby.</li><li>Ask for a drawing to put on the incubator.</li><li>Record them singing for the baby, if the unit allows it.</li><li>Visit, if allowed and they are healthy, preparing them beforehand for the wires and sounds.</li></ul></div>
+      <div class="card"><h3>Protect their time</h3><ul><li>Keep routines: school, bedtime, activities.</li><li>Have a moment just with them every day, even a short one.</li><li>Tantrums, regression (going back to a dummy, wetting the bed) or jealousy are normal reactions.</li><li>Let their nursery or school teacher know.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-casal">
+    <h2 id="t-casal">The couple: both of you rowing, each in your own way</h2>
+    <div class="grid">
+      <div class="card"><h3>Different ways of coping</h3><p>One wants to talk about everything, the other needs silence. One cries, the other becomes practical and organised. Neither way is wrong. Tell each other what you need.</p></div>
+      <div class="card"><h3>Share, don't double up</h3><p>Take turns: who stays on the unit, who rests, who looks after the house and the siblings. Both of you being there all the time wears you out and does not help a healthy transition.</p></div>
+      <div class="card"><h3>You are still a couple</h3><p>A coffee together outside the hospital, a walk, ten minutes without talking about the baby. And if you are a single parent, find someone you trust who can be your "second oar".</p></div>
+    </div>
+  </section>
+</section>
+
+<!-- ============ FERRAMENTAS ============ -->
+<section class="view" data-view="ferramentas" aria-labelledby="t-ferr" hidden>
+  <div class="view-head has-photo">
+    <span class="eyebrow">Diary and calculator</span>
+    <h1 id="t-ferr">A journey measured in grams and first times</h1>
+  <figure class="photo"><img src="fotos/ferramentas.jpg" alt="A newborn's tiny feet" loading="lazy" decoding="async" style="object-position:50% 40%"></figure></div>
+
+  <section class="block" aria-labelledby="t-diario">
+    <h2 id="t-diario">The <abbr title="Neonatal Intensive Care Unit">NICU</abbr> Diary</h2>
+    <div class="diary">
+      <div class="prose">
+        <p>A diary to print and keep. It has a page about the birth, daily pages to record weight, victories and questions for the team, a "first times" list, a weight chart and a page to write to your baby.</p>
+        <p>Print the daily pages as many times as you need. Many parents say that, later on, this is one of the things they most treasure.</p>
+        <div class="row"><a class="btn" href="diario-ucin-en.pdf" target="_blank" rel="noopener">Open the diary (PDF, A4)</a></div>
+      </div>
+      <div class="paper" aria-hidden="true">
+        <b style="font-family:var(--display);font-size:1.15rem">Day 23 · 33+1 weeks</b>
+        <div class="line">Today's weight: <i>1,480 g</i> (+20 g)</div>
+        <div class="line">Today you managed: <i>you moved from CPAP to nasal prongs</i></div>
+        <div class="line">First time: <i>first bath, with Dad</i></div>
+        <div class="line">Ask the team: <i>when can feeding at the breast start?</i></div>
+        <div class="line">How I feel: <i>tired, but I smiled today</i></div>
+        <span class="muted" style="font-size:.8rem">Example of a completed page</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-calc">
+    <h2 id="t-calc">Corrected age calculator</h2>
+    <p class="prose">A premature baby reaches milestones according to their corrected age, not their date of birth. A 4-month-old baby born 2 months early is comparable, in development, to a 2-month-old baby.</p>
+    <div class="calc">
+      <form class="card" id="calcForm" novalidate>
+        <div class="field"><label for="birth">Date of birth</label><input type="date" id="birth" required></div>
+        <div class="row">
+          <div class="field"><label for="gaw">Weeks of gestation</label><input type="number" id="gaw" min="22" max="42" step="1" inputmode="numeric" required></div>
+          <div class="field"><label for="gad">and days</label><input type="number" id="gad" min="0" max="6" step="1" inputmode="numeric" value="0"></div>
+        </div>
+        <div class="field"><label for="ref">Calculate for the date</label><input type="date" id="ref"></div>
+        <button class="btn" type="submit">Calculate</button>
+        <p class="muted" style="font-size:.85rem">The calculation is done only on your device. No data is sent or stored.</p>
+      </form>
+      <div class="card result" id="calcResult" aria-live="polite"></div>
+    </div>
+    <div class="note"><strong>Two important notes</strong><p>Corrected age is used to assess growth and development, usually up to 2 years of age. Vaccines in the Portuguese National Vaccination Programme follow chronological age, that is, the date of birth, unless a doctor advises otherwise.</p></div>
+  </section>
+</section>
+
+<!-- ============ TRADUTOR ============ -->
+<section class="view" data-view="tradutor" aria-labelledby="t-tradutor" hidden>
+  <div class="view-head has-photo">
+    <span class="eyebrow">The <abbr title="Neonatal Intensive Care Unit">NICU</abbr> Translator</span>
+    <h1 id="t-tradutor">Look at your baby first, then at the monitor</h1>
+    <p class="lead">Monitors are designed to warn the team very early, long before there is any danger. That is why they beep so often. Most alarms are caused by movement, crying or a sensor that has come loose.</p>
+  <figure class="photo"><img src="fotos/tradutor.jpg" alt="A baby's feet in the incubator, with the oximetry sensor on one of them" loading="lazy" decoding="async" style="object-position:40% 50%"></figure></div>
+
+  <section class="block" aria-labelledby="t-monitor">
+    <h2 id="t-monitor">How to read the monitor</h2>
+    <div class="monitor-wrap">
+      <div class="monitor" role="group" aria-label="Example cardiorespiratory monitor">
+        <div class="mrow">
+          <div class="wave w-hr" data-k="fc" aria-hidden="true"><span class="wl">HR</span><svg viewBox="0 0 400 46" preserveAspectRatio="none"><path d="M0 28 L8 28 Q11 22 14 28 L19 28 L21 31 L24 5 L27 38 L29 28 L33 28 Q38 19 43 28 L50 28 L58 28 Q61 22 64 28 L69 28 L71 31 L74 5 L77 38 L79 28 L83 28 Q88 19 93 28 L100 28 L108 28 Q111 22 114 28 L119 28 L121 31 L124 5 L127 38 L129 28 L133 28 Q138 19 143 28 L150 28 L158 28 Q161 22 164 28 L169 28 L171 31 L174 5 L177 38 L179 28 L183 28 Q188 19 193 28 L200 28 L208 28 Q211 22 214 28 L219 28 L221 31 L224 5 L227 38 L229 28 L233 28 Q238 19 243 28 L250 28 L258 28 Q261 22 264 28 L269 28 L271 31 L274 5 L277 38 L279 28 L283 28 Q288 19 293 28 L300 28 L308 28 Q311 22 314 28 L319 28 L321 31 L324 5 L327 38 L329 28 L333 28 Q338 19 343 28 L350 28 L358 28 Q361 22 364 28 L369 28 L371 31 L374 5 L377 38 L379 28 L383 28 Q388 19 393 28 L400 28" fill="none" stroke="#3EE07A" stroke-width="2" stroke-linejoin="round"/></svg></div>
+  <button class="readout hr" data-explain="fc" aria-pressed="true"><small>HR · bpm</small><b>152</b></button>
+        </div>
+        <div class="mrow">
+          <div class="wave w-spo2" data-k="spo2" aria-hidden="true"><span class="wl">SpO₂</span><svg viewBox="0 0 400 46" preserveAspectRatio="none"><path d="M-38 38 C-35 38 -32 8 -28 8 C-24 8 -22 18 -19 20 C-17 17 -15 17 -13 22 C-6 32 2 37 12 38 L12 38 C15 38 18 8 22 8 C26 8 28 18 31 20 C33 17 35 17 37 22 C44 32 52 37 62 38 L62 38 C65 38 68 8 72 8 C76 8 78 18 81 20 C83 17 85 17 87 22 C94 32 102 37 112 38 L112 38 C115 38 118 8 122 8 C126 8 128 18 131 20 C133 17 135 17 137 22 C144 32 152 37 162 38 L162 38 C165 38 168 8 172 8 C176 8 178 18 181 20 C183 17 185 17 187 22 C194 32 202 37 212 38 L212 38 C215 38 218 8 222 8 C226 8 228 18 231 20 C233 17 235 17 237 22 C244 32 252 37 262 38 L262 38 C265 38 268 8 272 8 C276 8 278 18 281 20 C283 17 285 17 287 22 C294 32 302 37 312 38 L312 38 C315 38 318 8 322 8 C326 8 328 18 331 20 C333 17 335 17 337 22 C344 32 352 37 362 38 L362 38 C365 38 368 8 372 8 C376 8 378 18 381 20 C383 17 385 17 387 22 C394 32 402 37 412 38" fill="none" stroke="#3FD3F0" stroke-width="2" stroke-linejoin="round"/></svg></div>
+  <button class="readout spo2" data-explain="spo2" aria-pressed="false"><small>SpO₂ · %</small><b>94</b></button>
+        </div>
+        <div class="mrow">
+          <div class="wave w-rr" data-k="fr" aria-hidden="true"><span class="wl">RR</span><svg viewBox="0 0 400 46" preserveAspectRatio="none"><path d="M0 23.0 L4 21.2 L8 19.5 L12 17.8 L16 16.3 L20 14.8 L24 13.4 L28 12.2 L32 11.2 L36 10.3 L40 9.7 L44 9.2 L48 9.0 L52 9.0 L56 9.2 L60 9.7 L64 10.3 L68 11.2 L72 12.2 L76 13.4 L80 14.8 L84 16.3 L88 17.8 L92 19.5 L96 21.2 L100 23.0 L104 24.8 L108 26.5 L112 28.2 L116 29.7 L120 31.2 L124 32.6 L128 33.8 L132 34.8 L136 35.7 L140 36.3 L144 36.8 L148 37.0 L152 37.0 L156 36.8 L160 36.3 L164 35.7 L168 34.8 L172 33.8 L176 32.6 L180 31.2 L184 29.7 L188 28.2 L192 26.5 L196 24.8 L200 23.0 L204 21.2 L208 19.5 L212 17.8 L216 16.3 L220 14.8 L224 13.4 L228 12.2 L232 11.2 L236 10.3 L240 9.7 L244 9.2 L248 9.0 L252 9.0 L256 9.2 L260 9.7 L264 10.3 L268 11.2 L272 12.2 L276 13.4 L280 14.8 L284 16.3 L288 17.8 L292 19.5 L296 21.2 L300 23.0 L304 24.8 L308 26.5 L312 28.2 L316 29.7 L320 31.2 L324 32.6 L328 33.8 L332 34.8 L336 35.7 L340 36.3 L344 36.8 L348 37.0 L352 37.0 L356 36.8 L360 36.3 L364 35.7 L368 34.8 L372 33.8 L376 32.6 L380 31.2 L384 29.7 L388 28.2 L392 26.5 L396 24.8 L400 23.0" fill="none" stroke="#F4D35E" stroke-width="2" stroke-linejoin="round"/></svg></div>
+  <button class="readout rr" data-explain="fr" aria-pressed="false"><small>RR · /min</small><b>48</b></button>
+        </div>
+        <p class="monitor-hint">Illustrative example. Tap a value to find out what it means. Colours and layout vary between monitors.</p>
+      </div>
+      <div class="card explain" id="explain" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-bips">
+    <h2 id="t-bips">The monitor beeped. What now?</h2>
+    <div class="grid two">
+      <div class="card"><h3>What usually causes an alarm</h3><ul><li>Your baby stretched a leg or moved a hand and the sensor stopped reading properly.</li><li>An electrode came off the chest.</li><li>Your baby is crying, doing a poo or being changed.</li><li>A brief drop in oxygen saturation or heart rate, very common in premature babies, which often resolves on its own or with gentle stimulation.</li><li>A technical alarm: for example, an infusion pump signalling that a fluid is running out.</li></ul></div>
+      <div class="card"><h3>What you can do</h3><ul><li>Look at your baby: skin colour, whether they are breathing and whether they are calm tell you more than the number.</li><li>Do not silence or touch the alarms or machines. The team sees and hears the alarms, often at a central monitoring station.</li><li>If the nurse does not come straight away, it is because they have already seen that it is not a concern.</li><li>If you are worried, call someone. Nobody will mind.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-aparelhos">
+    <h2 id="t-aparelhos">The equipment around your baby</h2>
+    <div class="grid">
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="a-dome" d="M4 16a10 7 0 0 1 20 0"/><path class="a-warm" d="M10 13.5c1.3-1.3 2.7 1.3 4 0s2.7 1.3 4 0" stroke-width="1.5"/><rect x="3" y="16" width="22" height="6" rx="2"/><circle cx="9" cy="17" r="1.5"/><circle cx="19" cy="17" r="1.5"/></svg></div><h3>Incubator</h3><p>An acrylic home that keeps the temperature and humidity your baby needs, because they cannot regulate them on their own yet. The side portholes are for touching your baby and giving the care they need.</p><p class="calm">It may have a cover on top: this creates shade and protects sleep.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 4h16v4H6z"/><path class="a-heat" d="M14 9v5"/><rect x="4" y="18" width="20" height="6" rx="2"/><path class="a-heat a-d2" d="M9 11l-2 3M19 11l2 3"/></svg></div><h3>Radiant warmer</h3><p>An open bed with a heat source above it. It is used when the team needs easy access to the baby, for example in the first days or after surgery.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="22" height="15" rx="2"/><path d="M6 13h4l2-4 3 7 2-3h5" opacity=".3"/><path class="a-trace" pathLength="100" d="M6 13h4l2-4 3 7 2-3h5"/><path d="M10 24h8"/></svg></div><h3>Cardiorespiratory monitor</h3><p>Shows heart rate, breathing and oxygen saturation, picked up by sticky electrodes on the chest and a light sensor on the foot or hand.</p><p class="calm">The sensor's red light does not heat up or hurt.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="12" height="18" rx="2"/><path class="a-flow" d="M16 10h4a4 4 0 0 1 4 4v10"/><path class="a-breath" d="M8 9h4M8 13h4M8 17h4"/></svg></div><h3>Ventilator</h3><p>Helps the baby breathe or breathes for them, through a thin tube that goes through the mouth or nose into the windpipe. While the tube is in place, the baby cannot cry out loud.</p><p class="calm">A baby with a tube can and should be touched. Many can have kangaroo care.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><g class="a-puff"><circle cx="14" cy="13" r="8"/><path d="M11 17c1 1 5 1 6 0"/><path d="M12 13v2M16 13v2"/></g><path class="a-flow" d="M2 13h4M26 13h-4"/></svg></div><h3>CPAP, DUOPAP, high flow</h3><p>Types of breathing support without a tube in the windpipe. Air under pressure goes in through small nasal prongs or a mask and keeps the lungs "open". The hat holds the system in place.</p><p class="calm">It can leave marks on the nose, and the tummy can become more swollen (air in the stomach and intestine). This is expected and the team keeps a close eye on it.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 14c4-6 16-6 20 0"/><path class="a-prong" d="M10 14v3M18 14v3"/><path class="a-air" d="M10 19.5v1.5M18 19.5v1.5" stroke-width="1.6"/><path d="M4 14h4M20 14h4"/></svg></div><h3>Nasal cannula</h3><p>Two small tubes in the nostrils that give a little extra oxygen. It is often the last step before breathing only the oxygen in room air.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="8" width="16" height="12" rx="2"/><path class="a-flow" d="M19 14h6"/><path d="M7 12h8"/><path class="a-fill" d="M7 16h8"/></svg></div><h3>Infusion pumps</h3><p>Devices that give fluids, intravenous nutrition and medicines in very precise amounts, drop by drop. They beep when a syringe is running out or when a medicine has finished.</p><p class="calm">It is an alarm for the team to change the syringe or the medicine, not a sign that your baby is worse.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 22c4-4 6-10 14-16" opacity=".35"/><path class="a-flow2" d="M20 6C12 12 10 18 6 22"/><circle cx="21" cy="6" r="2"/><path d="M4 24l3-3"/></svg></div><h3>Catheters (lines)</h3><p>Thin tubes placed in a vein to give fluids, nutrition and medicines. They can be peripheral (in the hand, foot, arm, etc.), umbilical (in the cord, in the first days) or an epicutaneous catheter (PICC line), which stays in longer.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 4v8a4 4 0 0 0 8 0V4"/><path class="a-drop" d="M14 16v8"/><path d="M10 24h8"/></svg></div><h3>Feeding tube</h3><p>A thin tube that goes through the mouth or nose into the stomach, so the baby can receive milk while they cannot yet feed at the breast or bottle.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 6h18"/><path class="a-light" d="M8 6l-2 5M14 6v5M20 6l2 5"/><rect x="6" y="18" width="16" height="5" rx="2"/></svg></div><h3>Phototherapy</h3><p>Blue light to treat jaundice. The baby wears eye protection while under the light.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 4v13a4 4 0 1 0 4 0V4a2 2 0 0 0-4 0z"/><path class="a-merc" d="M14 19V8" stroke-width="1.8"/></svg></div><h3>Temperature probe</h3><p>A small device stuck to the skin with an adhesive patch, which measures skin temperature so the incubator can adjust the heat and/or the nurse can monitor the temperature.</p></div>
+      <div class="card equip"><div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect class="a-cuff" x="6" y="10" width="16" height="8" rx="4"/><path d="M14 18v4a3 3 0 0 0 3 3h4"/></svg></div><h3>Blood pressure cuff</h3><p>A tiny cuff on the arm or leg that squeezes from time to time to measure blood pressure.</p></div>
+    </div>
+  </section>
+
+  <div class="note"><strong>Found a word you don't know?</strong><p>Look it up in the <a href="#glossario">Glossary</a>, with more than 80 terms explained in plain language.</p></div>
+</section>
+
+<!-- ============ GLOSSÁRIO ============ -->
+<section class="view" data-view="glossario" aria-labelledby="t-gloss" hidden>
+  <div class="view-head">
+    <span class="eyebrow">Glossary</span>
+    <h1 id="t-gloss">From "hospital-speak" to plain English</h1>
+    <p class="lead">Terms you will hear on the unit, explained simply. If a word is not here, ask the team: no question is out of place.</p>
+  </div>
+  <section class="block" aria-label="List of terms">
+    <div class="search"><label for="glossSearch" class="muted">Search for a term</label><input id="glossSearch" type="search" placeholder="E.g. apnoea, jaundice, corrected age" autocomplete="off"><span class="muted" id="glossCount"></span></div>
+    <dl class="gloss" id="gloss">
+      <div><dt>Abdominal distension</dt><dd>A swollen tummy. It may just be air, but the team watches it closely in premature babies.</dd></div>
+      <div><dt>Anaemia and transfusion</dt><dd>Anaemia is a shortage of red blood cells, common in premature babies. If needed, the baby receives a blood transfusion.</dd></div>
+      <div><dt>Analgesia</dt><dd>Pain relief, with medicines or with measures such as sucrose, containment, sucking and kangaroo care.</dd></div>
+      <div><dt>Antibiotic</dt><dd>A medicine that fights infections caused by bacteria. In the NICU it is often started as a precaution while waiting for test results.</dd></div>
+      <div><dt>Apnoea</dt><dd>A pause in breathing longer than normal (usually 20 seconds or more, or shorter if it comes with a drop in heart rate or oxygen saturation). It is very common in premature babies, because the breathing centre in the brain is still maturing.</dd></div>
+      <div><dt>Bilirubin</dt><dd>A yellow substance produced by the normal breakdown of red blood cells. A newborn's liver still clears it slowly.</dd></div>
+      <div><dt>Blood culture</dt><dd>A test that looks for bacteria in the blood. The result usually takes a few days.</dd></div>
+      <div><dt>Blood gas <span class="tag">"a gas"</span></dt><dd>A test on a small drop of blood that shows how breathing is going (oxygen, carbon dioxide and blood acidity).</dd></div>
+      <div><dt>Bradycardia <span class="tag">"brady"</span></dt><dd>A drop in heart rate below the expected value for the baby. In premature babies it often comes with apnoea and usually recovers on its own or with gentle stimulation.</dd></div>
+      <div><dt>Bronchopulmonary dysplasia <span class="tag">BPD</span></dt><dd>A chronic lung disease in some babies who needed oxygen or ventilation for a long time. It usually improves as the lungs grow.</dd></div>
+      <div><dt>Caffeine</dt><dd>A medicine (caffeine citrate) widely used in premature babies to stimulate breathing and reduce apnoeas.</dd></div>
+      <div><dt>Chronological age</dt><dd>The time since birth. It is the "calendar" age.</dd></div>
+      <div><dt>Colostrum</dt><dd>The first milk, thick and yellowish. It comes in drops and is very rich in antibodies. It can be put in the baby's mouth even before they start feeding.</dd></div>
+      <div><dt>Containment and positioning</dt><dd>Keeping the baby snugly tucked, with arms and legs bent close to the body and hands near the face, inside a "nest". It mimics the womb and helps calm the baby and develop posture.</dd></div>
+      <div><dt>Corrected age</dt><dd>The age the baby would be if they had been born on their due date (40 weeks). It is calculated by subtracting from the chronological age the number of weeks that were missing to reach 40. It is used to assess growth and development, usually up to 2 years of age. Try the <a href="#ferramentas">calculator</a>.</dd></div>
+      <div><dt>Cranial ultrasound <span class="tag">"head scan"</span></dt><dd>An ultrasound scan of the brain through the fontanelle (the "soft spot"). It does not hurt and can be done with the baby inside the incubator.</dd></div>
+      <div><dt>CRP and full blood count</dt><dd>Blood tests. CRP (C-reactive protein) helps show whether there is inflammation or infection. The full blood count counts red cells, white cells and platelets.</dd></div>
+      <div><dt>Cyanosis</dt><dd>A bluish or purplish colour of the skin and lips, due to lack of oxygen.</dd></div>
+      <div><dt>Desaturation <span class="tag">"desat"</span></dt><dd>A drop in oxygen saturation below the target. It can happen during apnoea, crying, feeding or straining.</dd></div>
+      <div><dt>Discharge</dt><dd>The moment the team decides your baby can go home: breathing without support, keeping their temperature, feeding and gaining weight.</dd></div>
+      <div><dt>Ductus arteriosus <span class="tag">PDA</span></dt><dd>A blood vessel that connects two arteries of the heart before birth and normally closes afterwards. In premature babies it can take longer to close and sometimes needs treatment.</dd></div>
+      <div><dt>Echocardiogram <span class="tag">"echo"</span></dt><dd>An ultrasound scan of the heart. It shows how the heart is working and whether there is any problem, such as an open ductus arteriosus.</dd></div>
+      <div><dt>Enteral feeding and gavage</dt><dd>Feeding through the digestive tract. Gavage means giving milk through the feeding tube, by gravity or with an infusion pump.</dd></div>
+      <div><dt>Epicutaneous catheter <span class="tag">PICC</span></dt><dd>A long, thin catheter placed in a vein in the arm or leg, reaching a large vein near the heart. It can stay in for several weeks.</dd></div>
+      <div><dt>Extubation</dt><dd>Removing the ventilator tube when the baby can breathe with less help. "Weaning" is the gradual reduction of support.</dd></div>
+      <div><dt>Fluid balance</dt><dd>A comparison between the fluids the baby receives and loses, recorded by the team throughout the day.</dd></div>
+      <div><dt>Follow-up clinic</dt><dd>Appointments after discharge to monitor growth and development, especially for premature babies.</dd></div>
+      <div><dt>Fontanelle</dt><dd>The "soft spot", a soft area on top of the head where the skull bones have not yet joined.</dd></div>
+      <div><dt>Fortifier</dt><dd>A supplement mixed into breast milk to give more protein, calories and minerals to premature babies who need to grow quickly.</dd></div>
+      <div><dt>Gastric residual</dt><dd>Milk still in the stomach before the next feed. The team may check it to see how well the baby is digesting.</dd></div>
+      <div><dt>Gastro-oesophageal reflux</dt><dd>Milk coming back up from the stomach into the oesophagus. It is very common in babies and in most cases improves as they grow.</dd></div>
+      <div><dt>Gestational age <span class="tag">GA</span></dt><dd>How many weeks of pregnancy had passed when the baby was born. It is written in weeks and days: 29+3 means 29 weeks and 3 days.</dd></div>
+      <div><dt>Grunting</dt><dd>A short sound at the end of each breath out. In a newborn it can be a sign of breathing difficulty.</dd></div>
+      <div><dt>Head circumference <span class="tag">HC</span></dt><dd>The measurement around the head, used to follow brain growth.</dd></div>
+      <div><dt>Hearing screening</dt><dd>A quick, painless test of hearing, usually done before discharge.</dd></div>
+      <div><dt>Heart murmur</dt><dd>An extra sound heard in the heart with a stethoscope. Many murmurs in newborns are innocent. When needed, a heart ultrasound (echocardiogram) is done.</dd></div>
+      <div><dt>Hypoglycaemia</dt><dd>Low blood sugar. It is usually measured with a heel prick to collect a drop of blood, and corrected with feeding or a drip.</dd></div>
+      <div><dt>Hypothermia</dt><dd>Body temperature below normal. Small babies lose heat very quickly, which is why incubators, hats and kangaroo care matter so much.</dd></div>
+      <div><dt>Hypotonia</dt><dd>Reduced muscle tone: the baby seems "floppy".</dd></div>
+      <div><dt>Hypoxic-ischaemic encephalopathy <span class="tag">HIE</span></dt><dd>Brain injury caused by a lack of oxygen or blood flow around the time of birth.</dd></div>
+      <div><dt>Inguinal hernia</dt><dd>A bulge in the groin, more common in premature babies. It is often repaired with minor surgery. In most cases it is not an emergency.</dd></div>
+      <div><dt>Intraventricular haemorrhage <span class="tag">IVH</span></dt><dd>Bleeding into the fluid spaces of the brain, more common in very small premature babies in the first days. It is classified in grades. Most mild cases leave no lasting effects. Ask the team to explain your baby's situation.</dd></div>
+      <div><dt>Intubation</dt><dd>Placing a thin tube in the windpipe, through the mouth or nose, to connect the baby to a ventilator.</dd></div>
+      <div><dt>Iron and vitamin D supplements</dt><dd>Many premature babies receive them in the first months to prevent anaemia and help build bones.</dd></div>
+      <div><dt>Jaundice</dt><dd>A yellowish colour of the skin and eyes caused by bilirubin. It is very common in newborns, and even more so in premature babies. It is treated with phototherapy when levels call for it.</dd></div>
+      <div><dt>Kangaroo Care</dt><dd>The baby undressed (in just a nappy), held skin to skin on the mother's or father's chest. See <a href="#pais">the kangaroo care guide</a>.</dd></div>
+      <div><dt>Lanugo</dt><dd>Fine, soft hair that covers the body of premature babies and falls out on its own over the following weeks.</dd></div>
+      <div><dt>Low birth weight</dt><dd>A birth weight under 2,500 g. Very low birth weight means under 1,500 g and extremely low birth weight under 1,000 g.</dd></div>
+      <div><dt>Lumbar puncture</dt><dd>Collecting a small amount of fluid from the spine with a fine needle, to rule out infection around the brain (meningitis).</dd></div>
+      <div><dt>Meconium</dt><dd>The first stools, dark and sticky.</dd></div>
+      <div><dt>Minimal handling</dt><dd>Grouping care into one moment so the baby can sleep in peace the rest of the time.</dd></div>
+      <div><dt>Necrotising enterocolitis <span class="tag">NEC</span></dt><dd>A serious inflammation of the bowel that can affect premature babies. A swollen tummy, vomiting or blood in the stools lead the team to stop milk feeds for a few days. Breast milk helps protect against it.</dd></div>
+      <div><dt>Newborn blood spot test</dt><dd>Screening for metabolic and hormonal conditions done on every newborn with a few drops of blood from the heel (the "heel prick"); in Portugal between the 3rd and 6th day of life. In premature babies it may be repeated.</dd></div>
+      <div><dt>Non-invasive ventilation <span class="tag">NIV</span></dt><dd>Breathing support without a tube in the windpipe, through nasal cannulas or a mask, such as CPAP or high flow.</dd></div>
+      <div><dt>Non-nutritive sucking</dt><dd>Sucking without receiving milk, for example on a dummy. It soothes, helps digestion and trains sucking.</dd></div>
+      <div><dt>Oedema</dt><dd>Swelling caused by fluid building up in the tissues.</dd></div>
+      <div><dt>Oral sucrose</dt><dd>A few drops of sugar water in the mouth, used to ease pain during small procedures such as a needle prick.</dd></div>
+      <div><dt>Oxygen therapy</dt><dd>Extra oxygen, in the amount the baby needs to keep their saturation on target.</dd></div>
+      <div><dt>Pain scale</dt><dd>A tool nurses use to assess the baby's pain through facial expression, crying, movements and vital signs.</dd></div>
+      <div><dt>Parenteral nutrition</dt><dd>Feeding given through a vein (sugars, proteins, fats, vitamins) while the gut cannot yet handle enough milk.</dd></div>
+      <div><dt>Percentile</dt><dd>A way of comparing weight, length or head size with other babies of the same age. What matters most is that the baby follows their own curve.</dd></div>
+      <div><dt>Periventricular leukomalacia</dt><dd>An injury to the white matter of the brain, which can affect motor development. It is monitored with ultrasound scans and developmental follow-up after discharge.</dd></div>
+      <div><dt>Platelets</dt><dd>Blood cells that help stop bleeding.</dd></div>
+      <div><dt>Pneumothorax</dt><dd>Air that escapes from the lung and sits between the lung and the chest wall, making breathing harder. It may need to be drained.</dd></div>
+      <div><dt>Polycythaemia</dt><dd>Too many red blood cells, which makes the blood thicker.</dd></div>
+      <div><dt>Postmenstrual age</dt><dd>Gestational age plus the time since birth. A baby born at 28 weeks who is 4 weeks old has a postmenstrual age of 32 weeks. It is the age used in the <abbr title="Neonatal Intensive Care Unit">NICU</abbr> before the due date.</dd></div>
+      <div><dt>Premature</dt><dd>A baby born before 37 weeks. Extremely premature means before 28 weeks, very premature between 28 and 32, and moderately or late premature between 32 and 37.</dd></div>
+      <div><dt>Prematurity</dt><dd>Birth before 37 completed weeks of pregnancy. It can be linked to the mother's health, the baby's health or the pregnancy itself, but often the cause is not known. The earlier a baby is born, the more support they usually need. World Prematurity Day is on 17 November, and its colour is purple.</dd></div>
+      <div><dt>Recession</dt><dd>The ribs, or the area just below them, "sink in" with each breath. It is a sign of breathing effort.</dd></div>
+      <div><dt>Respiratory distress syndrome <span class="tag">RDS</span></dt><dd>Difficulty breathing caused by a lack of surfactant in immature lungs. It is the most common reason premature babies need breathing support.</dd></div>
+      <div><dt>Retinopathy of prematurity <span class="tag">ROP</span></dt><dd>A change in how the blood vessels of the retina develop. The most premature babies are screened by an eye doctor, even after discharge, so it can be treated in time if needed.</dd></div>
+      <div><dt>Saturation <span class="tag">SpO₂, "sats"</span></dt><dd>The percentage of oxygen carried in the blood, measured by the light sensor. The target is set by the team for each baby. In premature babies on oxygen, a value that is too high is not wanted either.</dd></div>
+      <div><dt>Sedation</dt><dd>Medication that calms and reduces discomfort, for example during ventilation.</dd></div>
+      <div><dt>Seizure</dt><dd>Abnormal electrical activity in the brain that can cause repetitive movements, stiffness or a fixed stare. In newborns the signs can be subtle.</dd></div>
+      <div><dt>Sepsis</dt><dd>A widespread infection in the blood. Babies in hospital are more vulnerable, which is why hand washing and limiting visitors matter so much.</dd></div>
+      <div><dt>Small for gestational age <span class="tag">SGA, IUGR</span></dt><dd>A baby born smaller than expected for the length of the pregnancy, sometimes because they grew less in the womb (intrauterine growth restriction).</dd></div>
+      <div><dt>Suctioning</dt><dd>Removing mucus from the nose, mouth or breathing tube with a thin catheter, to help the baby breathe better.</dd></div>
+      <div><dt>Surfactant</dt><dd>A substance that stops the alveoli (the tiny air sacs of the lungs) from collapsing. It can be given to the baby through a tube or a thin catheter in the windpipe.</dd></div>
+      <div><dt>Tachycardia</dt><dd>A faster heartbeat than usual. It can happen with crying, fever, pain or some medicines.</dd></div>
+      <div><dt>Tachypnoea</dt><dd>Breathing faster than normal for the baby's age.</dd></div>
+      <div><dt>Therapeutic hypothermia</dt><dd>Controlled cooling of the baby's body for 72 hours, used in some cases of hypoxic-ischaemic encephalopathy to protect the brain.</dd></div>
+      <div><dt>Thermoregulation</dt><dd>The ability to keep body temperature steady. In premature babies it is still immature, so they need the controlled environment of the incubator.</dd></div>
+      <div><dt>Transient tachypnoea</dt><dd>Fast breathing in the first days of life, because the lungs take time to clear the fluid they held in the womb. It usually settles within a few days.</dd></div>
+      <div><dt>Umbilical catheter</dt><dd>A catheter placed in the umbilical cord vessels in the first days, to give medication and take blood for tests without extra needle pricks.</dd></div>
+      <div><dt>Urine output</dt><dd>The amount of urine produced. It helps show how the kidneys and fluid balance are doing.</dd></div>
+      <div><dt>Vital signs</dt><dd>Heart rate, breathing, oxygen saturation, temperature and blood pressure.</dd></div>
+      <div><dt>Vitamin K</dt><dd>A vitamin given to all newborns soon after birth to prevent bleeding.</dd></div>
+      <div><dt>X-ray <span class="tag">radiograph</span></dt><dd>An image of the lungs, abdomen or bones, taken in the incubator itself with a very low dose of radiation.</dd></div>
+    </dl>
+    <p class="muted" id="glossEmpty" hidden>We couldn't find that term. Ask the team, and suggest we add it using the contact in the footer.</p>
+  </section>
+</section>
+
+<!-- ============ GRADUADOS ============ -->
+<section class="view" data-view="graduados" aria-labelledby="t-grad" hidden>
+  <div class="view-head has-photo">
+    <span class="eyebrow">Graduates' Corner</span>
+    <h1 id="t-grad">They also started out in an incubator</h1>
+    <p class="lead">Stories of babies who spent time in the <abbr title="Neonatal Intensive Care Unit">NICU</abbr> and who today run, play and go to school. Told by their families, with their permission.</p>
+  <figure class="photo"><img src="fotos/graduados.jpg" alt="A baby asleep, wearing a hat and holding a soft toy" loading="lazy" decoding="async" style="object-position:40% 50%"></figure></div>
+  <div class="story-soon"><svg width="56" height="56" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 29C6.5 21.5 3.5 15.5 6.2 10.6 8.8 6 14.3 6.3 17 10.4 19.7 6.3 25.2 6 27.8 10.6 30.5 15.5 27.5 21.5 17 29Z" fill="var(--surface)" stroke="var(--primary)" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 17.5h7.5l2-4 3 7 2.2-5 1.6 2H30" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h2>The first stories are on their way</h2><p>Soon you will find photos and words here from families who have already been on this journey. Yours could be one of them.</p></div></div>
+  <section class="block" aria-labelledby="t-partilhar">
+    <h2 id="t-partilhar">Would you like to share your story?</h2>
+    <p class="prose">Write to <a href="mailto:contacto.neobond@gmail.com"><b>contacto.neobond@gmail.com</b></a> with a few lines about your journey and, if you like, a "before" and a "now" photo. Please state your permission. You can ask for your story to be removed at any time.</p>
+  </section>
+</section>
+
+<!-- ============ ALTA ============ -->
+<section class="view" data-view="alta" aria-labelledby="t-alta" hidden>
+  <div class="view-head has-photo">
+    <span class="eyebrow">Getting ready for discharge</span>
+    <h1 id="t-alta">The big day: going home</h1>
+    <p class="lead">It is the most awaited day, but it can also be scary: "and now, without monitors?". Babies only go home when they are ready. Preparation starts weeks before, with you giving more and more of the care in the unit. The care team will not discharge a baby home unless it is safe to do so.</p>
+  <figure class="photo"><img src="fotos/alta.jpg" alt="A baby sleeping peacefully with an adult beside them" loading="lazy" decoding="async" style="object-position:60% 50%"></figure></div>
+
+  <section class="block" aria-labelledby="t-check">
+    <h2 id="t-check">Discharge checklist</h2>
+    <div class="progress"><div class="track"><div class="fill" id="chkFill"></div></div><b id="chkCount">0 of 0</b><button class="btn ghost" id="chkReset" type="button">Clear</button></div>
+    <p class="muted" style="font-size:.9rem">Your ticks are saved only in this browser.</p>
+    <div class="check-groups" id="checklist">
+      <fieldset><legend>At home</legend>
+        <label><input type="checkbox" id="c1"> Cot or Moses basket with a firm, well-fitting mattress and no pillows, duvets, bumpers or soft toys.</label>
+        <label><input type="checkbox" id="c2"> Cot in the parents' room.</label>
+        <label><input type="checkbox" id="c3"> Room at a comfortable temperature, about 20 to 22 °C, without draughts.</label>
+        <label><input type="checkbox" id="c4"> Home and car free of tobacco smoke, including on the balcony and on clothes.</label>
+        <label><input type="checkbox" id="c5"> Clothes in the right size, cotton, washed with a mild detergent.</label>
+        <label><input type="checkbox" id="c6"> Nappies in the baby's size and a digital thermometer.</label>
+        <label><input type="checkbox" id="c7"> Breast pump, bottles and a way to sterilise them, if you need them.</label>
+      </fieldset>
+      <fieldset><legend>The journey home</legend>
+        <label><input type="checkbox" id="c8"> A car seat suitable for the baby's weight, fitted rear-facing and tested before discharge day.</label>
+        <label><input type="checkbox" id="c9"> A newborn insert for small babies, if the seat has one. No thick blankets under the harness.</label>
+        <label><input type="checkbox" id="c10"> An adult in the back seat next to the baby on the first journeys.</label>
+        <a class="more" href="#cadeira">Full car seat guide<span aria-hidden="true"> →</span></a>
+      </fieldset>
+      <fieldset><legend>What we can already do</legend>
+        <label><input type="checkbox" id="c11"> Feed the baby (breast, bottle or both) and recognise signs of hunger and fullness.</label>
+        <label><input type="checkbox" id="c12"> Bath, change nappies and dress the baby.</label>
+        <label><input type="checkbox" id="c13"> Take the baby's temperature.</label>
+        <label><input type="checkbox" id="c14"> Give medication and vitamins: what, how much and when.</label>
+        <label><input type="checkbox" id="c15"> Put the baby down to sleep safely.</label>
+        <label><input type="checkbox" id="c16"> Recognise the <a href="#sinais">warning signs</a>.</label>
+      </fieldset>
+      <fieldset><legend>Paperwork and appointments</legend>
+        <label><input type="checkbox" id="c18"> Discharge letter and Child Health Record (Boletim de Saúde Infantil e Juvenil).</label>
+        <label><input type="checkbox" id="c19"> Baby registered at the health centre, with a family doctor and nurse.</label>
+        <label><input type="checkbox" id="c20"> Appointments booked: neonatal follow-up, eyes, hearing, others.</label>
+        <label><input type="checkbox" id="c21"> Vaccines recorded and next dates noted.</label>
+        <label><input type="checkbox" id="c23"> Prescriptions for medication and the unit's contacts saved.</label>
+      </fieldset>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="t-casa">
+    <h2 id="t-casa">Special care at home</h2>
+    <div class="grid">
+      <div class="card"><h3>Visitors</h3><ul><li>In the first weeks, have few visitors, especially in autumn and winter.</li><li>Anyone with a cold, cough, fever or cold sore should come another time.</li><li>Everyone washes their hands on arrival. No kisses on the baby's face or hands.</li><li>Avoid crowded indoor places, such as shopping centres, in the first months.</li><li>It helps if everyone close to the baby is up to date with vaccines, including the flu jab.</li></ul></div>
+      <div class="card"><h3>Bath time</h3><ul><li>It doesn't need to be daily: two to three times a week is enough, with nappy-area care every day.</li><li>Water at about 37 °C, checked with your elbow or a bath thermometer.</li><li>A warm bathroom, a short bath (5 to 10 minutes) and everything ready beforehand.</li><li>Dry the skin folds well. Never leave the baby alone in the bath, not even for a second.</li></ul></div>
+      <div class="card"><h3>Safe sleep</h3><ul><li>Always on their back, unless the doctor advises otherwise.</li><li>In their own cot, in the parents' room, for at least the first 6 months.</li><li>Don't share a bed with the baby, especially a premature baby. Don't fall asleep with them on the sofa.</li><li>Head uncovered, not too many clothes. Feet at the bottom of the cot.</li><li>Premature babies wake often. Follow the team's advice on the longest gap between feeds.</li><li>When awake and supervised, a little "tummy time" helps development.</li></ul></div>
+      <div class="card"><h3>Feeding</h3><ul><li>Hunger cues: bringing hands to the mouth, rooting, sucking movements. Crying is already a late sign.</li><li>At least 6 well-wet nappies a day usually show they are getting enough.</li><li>Regular weighing at the health centre, as agreed.</li></ul></div>
+      <div class="card"><h3>Temperature</h3><ul><li>Normal, taken under the arm: between 36.5 and 37.5 °C.</li><li>Dress the baby in one more layer than you. Feel the back of the neck to check if they are warm or cold: hands and feet can be misleading.</li></ul></div>
+      <div class="card"><h3>Development</h3><ul><li>Compare milestones with their <a href="#ferramentas">corrected age</a>.</li><li>Go to the development check-ups, even if all is well: they help to spot early anything that can be helped.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="block" id="sinais" aria-labelledby="t-alertas">
+    <h2 id="t-alertas">Warning signs: when to stay calm and when to act</h2>
+    <div class="alert-grid">
+      <div class="alert red"><span class="who">Call 112</span><ul><li>Stops breathing or has long pauses (about 20 seconds or more).</li><li>Has great difficulty breathing: breathing very fast, straining to breathe, skin pulling in between the ribs or below the neck, grunting, wheezing, or a hoarse cough with noisy breathing.</li><li>Lips, tongue, skin or nails turn blue or grey, or the baby becomes very pale and unusually cold.</li><li>Is very floppy, very sleepy or hard to wake, and does not respond as usual.</li><li>Has a seizure (rhythmic movements that do not stop when you hold the arm or leg, a fixed stare, stiffness), strong or long-lasting trembling, or loses consciousness.</li><li>Tiny pinprick-like spots appear on the skin that do not fade when you press on them, or bruises appear suddenly or keep spreading.</li><li>Has a cry very different from usual, weak or impossible to soothe, is constantly irritable or keeps grunting.</li><li>Chokes and does not recover quickly, especially if the baby becomes unresponsive.</li></ul></div>
+      <div class="alert amber"><span class="who">Go to A&E, call SNS 24: 808 24 24 24</span><ul><li>Fever: rectal temperature of 38 °C or more, or underarm temperature of 37.6 °C or more, even if the baby seems well. Under 3 months of age, a fever always needs to be seen in person.</li><li>Low temperature (below 36.5 °C rectal) or a body that feels unusually cold and does not warm up after wrapping. At this age, it can be a sign of serious infection.</li><li>Grunting with every breath out, fast breathing, ribs sinking in or nostrils flaring when breathing.</li><li>Refuses several feeds in a row, has a weak suck or eats much less than usual.</li><li>Signs of dehydration: far fewer wet nappies, a dry mouth or crying without tears.</li><li>Repeated or projectile vomiting, green or bloody vomit, or watery or bloody diarrhoea.</li><li>A very swollen or hard tummy, or blood in the stools.</li><li>Skin getting more and more yellow, especially if the yellow reaches the arms and legs, or very pale or white stools.</li><li>Very pale or greyish, very irritable or grunting.</li><li>A bulging fontanelle (soft spot) when the baby is calm.</li><li>Whenever you feel your baby is “not right”, even if you cannot say why. At this age, it is better to ask for them to be seen.</li></ul></div>
+      <div class="alert green"><span class="who">Normal: you can relax</span><ul><li>Sneezing and hiccups.</li><li>Noisy breathing through the nose, without breathing effort.</li><li>Irregular breathing with short pauses of a few seconds that restarts on its own.</li><li>Bringing up small amounts of milk after feeds.</li><li>Startles and chin trembling when crying.</li><li>Stools of different colours (yellow, greenish, brown) and frequency that varies a lot from baby to baby.</li><li>Grunts and grimaces during sleep.</li><li>Dry, peeling skin.</li></ul></div>
+    </div>
+    <div class="note"><strong>If in doubt, call SNS 24: 808 24 24 24</strong><p>To speak to a nurse at any time (Portugal's health line). If your baby was discharged recently, you can also call the unit. Trust your instincts: you know your baby.</p></div>
+  </section>
+</section>
+
+<!-- ============ SOBRE / CRÉDITOS ============ -->
+<!-- ============ CADEIRA AUTO ============ -->
+<section class="view" data-view="cadeira" aria-labelledby="t-cadeira" hidden>
+  <div class="view-head">
+    <span class="eyebrow">Car seat</span>
+    <h1 id="t-cadeira">The first car journey</h1>
+    <p class="lead">From the very first journey, a newborn should travel in an approved seat, rear-facing, properly fitted and adjusted to their size. In babies who are premature, of low weight, have low muscle tone, airway problems or need oxygen, the semi-reclined position of the seat can make breathing harder. In these cases the team may do a car seat test before discharge.</p>
+  </div>
+  <div class="golden"><div class="gold"><span class="gi"><svg width="30" height="30" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 9H8l3-3M8 9l3 3"/><path d="M6 15h14a3 3 0 0 1 0 6H9"/><circle cx="9" cy="21" r="2"/></svg></span><b>Rear-facing</b><span>Always, from the very first journey.</span></div><div class="gold"><span class="gi"><svg width="30" height="30" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10a3 3 0 0 1 3-3h4v13"/><path d="M12 14h9a2 2 0 0 1 2 2v4"/><path d="M4 20h20"/></svg></span><b>In the back seat</b><span>Never in front of an active airbag.</span></div><div class="gold"><span class="gi"><svg width="30" height="30" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v8l5 4 5-4V5"/><path d="M14 17v6"/><path d="M11 5h6"/></svg></span><b>Snug harness</b><span>One finger fits between strap and baby.</span></div><div class="gold"><span class="gi"><svg width="30" height="30" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18c4-1 6-6 10-6s6 5 10 6"/><circle cx="14" cy="8" r="2.5"/><path d="M4 22h20"/></svg></span><b>Head supported</b><span>Not dropping forwards or sideways.</span></div></div>
+  <div class="grid two"><div class="card"><h3>Before you buy</h3><ul class="ticks"><li>Choose an approved seat that suits your baby's weight, height and age. For a newborn this is usually an infant carrier (group 0+) or an i-Size seat designed for use from birth.</li><li>Check the approval label and the weight and height limits given by the manufacturer. Older models follow regulation ECE R44 (versions 03 or 04); newer ones follow regulation R129, known as i-Size.</li><li>Check beforehand that the seat fits your car: the type of fixing (seat belt or ISOFIX), the angle, the space available and, if you use the belt, whether it is long enough to fit the seat rear-facing.</li><li>Do not buy or use a seat that has been in an accident, whose history you don't know, with missing parts or without instructions. Check its expiry date and general condition too.</li></ul></div><div class="card"><h3>Fitting it safely</h3><ul class="ticks"><li>Always fit the seat rear-facing, preferably in the back seat. Never in a seat with an active front airbag.</li><li>Secure it with the seat belt or ISOFIX, following the seat's and the car's manuals exactly. Once fitted, it should not be loose or twist.</li><li>With ISOFIX, also use the third anchor point (support leg or top tether) when the model requires it. This is what stops the seat rotating in a crash.</li><li>Do a trial fitting before the birth and, if possible, ask someone trained to check it, at the maternity unit or at a car seat checking point. In Portugal, the Alta Segura programme offers fitting practice during the hospital stay and a check on discharge day.</li></ul></div><div class="card"><h3>Adjusting it to your baby</h3><ul class="ticks"><li>Your baby travels half-sitting, with head, neck and back well supported. The head should not drop forwards or to the side.</li><li>Use the newborn inserts that come with the seat and set the headrest at the right height.</li><li>The harness should be firm over the shoulders: about one finger should fit between the strap and your baby.</li><li>The straps come out at the right height for the shoulders and are not twisted. If the seat has a chest clip, it sits at armpit level, as the manual says.</li><li>Do not put cushions, thick blankets, nests or accessories not made by the manufacturer between your baby and the seat. They change how your baby is held and the position of the head.</li></ul></div><div class="card"><h3>The first journey and after</h3><ul class="ticks"><li>On discharge day, bring the seat already fitted and tested. The infant carrier is for the car journey.</li><li>At first, avoid long journeys. Stop often, take your baby out of the seat and let them stretch and change position.</li><li>The car seat is not a cot: don't use it for sleep or for long periods out of the car.</li><li>Never leave your baby alone in the car, not even for a minute.</li><li>If there is any clinical concern, on longer journeys an adult can sit in the back beside your baby to keep an eye on breathing and comfort.</li></ul></div></div>
+  <section class="block" aria-labelledby="t-teste">
+    <h2 id="t-teste">The car seat test</h2>
+    <p class="prose">Also called the "car seat challenge". Not every healthy newborn needs it. It is mainly for babies who may struggle to breathe in the semi-reclined position: premature babies, babies of low weight, with low muscle tone, with malformations of the face or airways, who need oxygen or who previously had to lie on their tummy.</p>
+    <ol class="tl"><li><b>Decide</b><span>The neonatal team looks at your baby's risk factors and decides whether the test is needed.</span></li><li><b>Prepare</b><span>Parents bring the seat they will use at home. The test is done in that seat, not in any other.</span></li><li><b>Monitor</b><span>Your baby is placed in the seat with the harness adjusted, and heart rate, breathing rate and oxygen saturation are recorded.</span></li><li><b>Time</b><span>Observation usually lasts one to two hours, with regular readings. It may be longer if the journey home is long.</span></li><li><b>Result</b><span>If there are drops in saturation, apnoeas, changes in breathing or instability, the team reviews the position, may use approved supports and repeats the test. If the problem continues, another safe way of travelling is agreed.</span></li></ol>
+    <p class="prose muted">Passing the test shows that your baby stays stable in that seat and in that position, but it does not remove all risk. That is why it should be guided by the team caring for your baby and done with the seat you will actually use.</p>
+  </section>
+  <div class="alert red"><span class="who">Warning signs during the journey</span><p>Stop somewhere safe and get help if your baby has difficulty breathing, turns bluish or very pale, has pauses in breathing, is very agitated or unusually sleepy, has their head dropping forwards or seems more and more uncomfortable in the seat. If your baby is not breathing or not responding, call 112.</p></div>
+  <p><a class="btn ghost" href="#alta">Back to getting ready for discharge</a></p>
+</section>
+
+<section class="view" data-view="sobre" aria-labelledby="t-sobre" hidden>
+  <div class="view-head has-photo">
+    <span class="eyebrow">Credits and terms</span>
+    <h1 id="t-sobre">Who made this site and why</h1>
+  <figure class="photo"><img src="fotos/sobre.jpg" alt="A baby's closed fist" loading="lazy" decoding="async" style="object-position:50% 45%"></figure></div>
+  <div class="grid two">
+    <div class="card"><h3>Who created it?</h3><p><b>Fernando Gameiro</b><br>Specialist Nurse in Child Health and Paediatrics, working in a Neonatal Intensive Care Unit.</p><p>This site was created with the following aims:</p><ul><li>To explain clearly, in plain language, the environment, equipment and language of the <abbr title="Neonatal Intensive Care Unit">NICU</abbr>, to reduce the fear of the unknown.</li><li>To support parents in their role as caregivers, encouraging bonding and taking part in daily care.</li><li>To acknowledge the family's emotions throughout the stay and to prepare them for discharge and the first days at home.</li></ul></div>
+    <div class="card"><h3>Contact</h3><p>Questions or suggestions about the site? Write to <a href="mailto:contacto.neobond@gmail.com"><b>contacto.neobond@gmail.com</b></a></p><p class="muted">This contact is not meant for any kind of clinical information. For that, please contact the professionals of the team caring for your baby.</p></div>
+  </div>
+  <section class="block" aria-labelledby="t-nome">
+    <h2 id="t-nome">Why NeoBond?</h2>
+    <div class="prose">
+      <p><b>Neo</b> comes from the Greek néos, meaning new. It is the same root as neonatal and neonatology, and here it stands for the baby: the one born too early, or the one who needed help in the very first days.</p>
+      <p><b>Bond</b> is the English word for the tie between people. In a neonatal unit, that tie is part of the treatment too. The parents' touch, voice and smell calm the baby, and kangaroo care helps them grow. It is also how parents gradually find their place beside the incubator.</p>
+      <p>I chose this name because that is what I would like the site to do: help make sure that, among the monitors and alarms, the connection between parents and their baby comes first. That is where the logo came from, a heart with a monitor line running through it.</p>
+    </div>
+  </section>
+  <section class="block" aria-labelledby="t-isencao">
+    <h2 id="t-isencao">Credits and disclaimer</h2>
+    <div class="prose">
+      <p><b>Authorship and content.</b> All technical content on this site was developed by the author, based on international best practice in neonatal nursing.</p>
+      <p><b>Information only.</b> This site is for information only and does not replace the personalised medical or nursing advice of the unit where your baby is being cared for.</p>
+      <p><b>Conflicts of interest.</b> This is an independent, informative project. It is non-profit and receives no funding from baby product or pharmaceutical brands.</p>
+      <p><b>Institutional.</b> This site is a personal initiative and does not officially represent the hospital where the author works.</p>
+      <p><b>Privacy.</b> This site does not collect personal data. The calculator works only on your device, and the discharge checklist is saved only in your browser.</p>
+      <p><b>Testimonials and images.</b> The stories and photos in the Graduates' Corner are published with the families' written consent, which they can withdraw at any time.</p>
+      <p><b>Content last reviewed:</b> December 2026.</p>
+    </div>
+  </section>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div><h3>Contributors</h3><p>A space to recognise the professionals and families who contribute to NeoBond.</p></div>
+      <div><h3>Notice</h3><p>The information here is meant to support, never to replace, the relationship between the health team and the family.</p></div>
+      <div><h3>Contact</h3><p>Questions or suggestions about the site? contacto.neobond@gmail.com</p><p><a href="#sobre">Terms and Credits</a></p></div>
+    </div>
+    <div class="legal">
+      <p>© 2026 <span class="wm" style="font-size:1em"><span class="neo">Neo</span><span class="bond">Bond</span></span>. All rights reserved.</p>
+      <p>This site is for information only and does not replace the personalised medical or nursing advice of the unit where your baby is being cared for.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button>
+<script>
+(function(){
+  var views = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
+  var names = views.map(function(v){return v.getAttribute('data-view');});
+  var anchors = {canguru:'pais', sinais:'alta'};
+  var navLinks = document.querySelectorAll('nav.main a');
+  var nav = document.getElementById('nav'), menuBtn = document.getElementById('menuBtn');
+  var groups = document.querySelectorAll('nav.main .grp');
+  function closeGroups(except){
+    for (var g=0; g<groups.length; g++) if (groups[g] !== except){ groups[g].classList.remove('open'); groups[g].querySelector('.grp-btn').setAttribute('aria-expanded','false'); }
+  }
+  for (var g=0; g<groups.length; g++) (function(grp){
+    var btn = grp.querySelector('.grp-btn');
+    btn.addEventListener('click', function(){
+      closeGroups(grp);
+      var o = grp.classList.toggle('open'); btn.setAttribute('aria-expanded', o ? 'true':'false');
+    });
+  })(groups[g]);
+  document.addEventListener('click', function(e){ if (!e.target.closest('.grp')) closeGroups(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeGroups(); });
+
+  function route(){
+    var h = (location.hash || '#inicio').slice(1);
+    var view = names.indexOf(h) >= 0 ? h : (anchors[h] || 'inicio');
+    views.forEach(function(v){ v.hidden = v.getAttribute('data-view') !== view; });
+    for (var i=0;i<navLinks.length;i++){
+      var a = navLinks[i];
+      if (a.getAttribute('href') === '#'+view) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+    }
+    nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false');
+    closeGroups();
+    for (var g=0; g<groups.length; g++) groups[g].classList.toggle('has-current', !!groups[g].querySelector('a[aria-current]'));
+    if (anchors[h]) { var t = document.getElementById(h); if (t) { t.scrollIntoView(); return; } }
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange', route);
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  route();
+
+  /* Língua */
+  var langLinks = document.querySelectorAll('[data-lang-go]');
+  for (var k=0;k<langLinks.length;k++) langLinks[k].addEventListener('click', function(e){
+    var go = this.getAttribute('data-lang-go');
+    try { localStorage.setItem('neobond-lang', go); } catch(err) {}
+    if (this.hasAttribute('aria-current')) { e.preventDefault(); return; }
+    e.preventDefault(); location.href = this.getAttribute('href') + location.hash;
+  });
+
+
+  /* Título, botão topo e revelação */
+  var baseTitle = document.title;
+  function setTitle(){
+    var cur = document.querySelector('nav.main a[aria-current="page"]');
+    document.title = (cur && cur.getAttribute('href') !== '#inicio') ? (cur.querySelector('b')||cur).textContent.trim() + ' · NeoBond' : baseTitle;
+  }
+  window.addEventListener('hashchange', setTitle); setTitle();
+  var toTop = document.getElementById('toTop');
+  function onScroll(){ toTop.hidden = window.scrollY < 700; }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); document.getElementById('conteudo').focus({preventScroll:true}); });
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('js-reveal');
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.grid > .card, .tiles > .tile, .tasks > li, section.block > h2').forEach(function(el, n){ el.classList.add('reveal'); el.style.transitionDelay = (n % 3) * 60 + 'ms'; io.observe(el); });
+  }
+
+  /* Monitor */
+  var texts = {
+    fc: ['Heart rate (HR)', 'How many times the heart beats per minute. In a newborn at rest it is usually between 120 and 160, and it goes up with crying or movement. During deep sleep it may drop a little.', 'If the number changes a lot suddenly, look at your baby: often the electrode has stopped reading properly because of movement.'],
+    spo2: ['Oxygen saturation (SpO₂)', 'The percentage of oxygen in the blood, measured by the red light of the sensor on the foot or hand. The target is set by the team for your baby and may not be 100%.', 'When the baby moves the part where the sensor is placed, the monitor can show false readings. An irregular wave on the screen usually means just that, and an alarm may sound.'],
+    fr: ['Respiratory rate (RR)', 'How many times the baby breathes per minute. In a newborn at rest it is usually between 30 and 60. Premature babies breathe irregularly, with short pauses.', 'This value is often read by the chest electrodes, so crying and movement easily change it.']
+  };
+  var explain = document.getElementById('explain');
+  var readouts = document.querySelectorAll('.readout');
+  function show(key){
+    var t = texts[key];
+    explain.innerHTML = '<span class="eyebrow">What am I looking at?</span><h3>'+t[0]+'</h3><p>'+t[1]+'</p><p class="muted">'+t[2]+'</p>';
+    for (var i=0;i<readouts.length;i++) readouts[i].setAttribute('aria-pressed', readouts[i].getAttribute('data-explain')===key ? 'true':'false');
+    var mon = document.querySelector('.monitor'); if (mon) { mon.classList.add('focus'); var ws = mon.querySelectorAll('.wave'); for (var w=0; w<ws.length; w++) ws[w].classList.toggle('on', ws[w].getAttribute('data-k')===key); }
+  }
+  for (var i=0;i<readouts.length;i++) readouts[i].addEventListener('click', function(){ show(this.getAttribute('data-explain')); });
+  show('fc');
+
+  /* Glossário */
+  var gs = document.getElementById('glossSearch'), gItems = document.querySelectorAll('#gloss > div'), gCount = document.getElementById('glossCount'), gEmpty = document.getElementById('glossEmpty');
+  function norm(s){ return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,''); }
+  function filter(){
+    var q = norm(gs.value.trim()), n = 0;
+    for (var i=0;i<gItems.length;i++){ var m = !q || norm(gItems[i].textContent).indexOf(q) >= 0; gItems[i].hidden = !m; if (m) n++; }
+    gCount.textContent = n + (n===1?' term':' terms');
+    gEmpty.hidden = n !== 0;
+  }
+  gs.addEventListener('input', filter); filter();
+
+  /* Calculadora */
+  var DAY = 86400000;
+  function iso(d){ var m=d.getMonth()+1, dd=d.getDate(); return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(dd<10?'0':'')+dd; }
+  function parse(v){ if(!v) return null; var p=v.split('-'); return Date.UTC(+p[0], +p[1]-1, +p[2]); }
+  function wd(days){ var w=Math.floor(days/7), d=days%7; return w+(w===1?' week':' weeks')+(d? ' and '+d+(d===1?' day':' days'):''); }
+  function months(days){ var m = Math.floor(days/30.4375); return m>=1 ? ' (about '+m+(m===1?' month':' months')+')' : ''; }
+  function fmt(ms){ var d=new Date(ms); return d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}); }
+  var f = document.getElementById('calcForm'), out = document.getElementById('calcResult');
+  var birth = document.getElementById('birth'), gaw = document.getElementById('gaw'), gad = document.getElementById('gad'), ref = document.getElementById('ref');
+  var today = new Date(); ref.value = iso(today);
+  var ex = new Date(today.getTime() - 45*DAY); birth.value = iso(ex); gaw.value = 30; gad.value = 2;
+  var isExample = true;
+  function calc(){
+    var b = parse(birth.value), r = parse(ref.value) || parse(iso(new Date())), w = parseInt(gaw.value,10), d = parseInt(gad.value||'0',10);
+    if (b===null || isNaN(w)) { out.innerHTML = '<p class="err">Enter the date of birth and the weeks of pregnancy at birth.</p>'; return; }
+    if (w<22 || w>42 || isNaN(d) || d<0 || d>6) { out.innerHTML = '<p class="err">Weeks of pregnancy must be between 22 and 42, and days between 0 and 6.</p>'; return; }
+    var chrono = Math.round((r-b)/DAY);
+    if (chrono < 0) { out.innerHTML = '<p class="err">The calculation date cannot be before the date of birth.</p>'; return; }
+    var ga = w*7+d, corr = ga >= 259 ? 0 : Math.max(0, 280-ga), pma = ga+chrono, corrected = chrono-corr, due = b + corr*DAY;
+    var h = isExample ? '<span class="example">Example: baby born at 30+2 weeks</span>' : '';
+    h += '<div class="res-row"><small>Chronological age</small><b>'+(chrono===0?'Born today':wd(chrono))+'</b><span class="muted">'+months(chrono).replace(/^ \(|\)$/g,'')+'</span></div>';
+    if (corr === 0) {
+      h += '<div class="res-row main"><small>Corrected age</small><b>Not needed</b><span class="muted">The baby was born at '+w+(d?'+'+d:'')+' weeks. From 37 weeks, chronological age is used.</span></div>';
+    } else if (corrected < 0) {
+      var pw = Math.floor(pma/7), pd = pma%7;
+      h += '<div class="res-row main"><small>Postmenstrual age</small><b>'+pw+'+'+pd+' weeks</b><span class="muted">The baby has not yet reached their due date. This is the age used in the NICU.</span></div>';
+      h += '<div class="res-row"><small>Still to go until 40 weeks</small><b>'+wd(-corrected)+'</b></div>';
+    } else {
+      h += '<div class="res-row main"><small>Corrected age</small><b>'+(corrected===0?'0 days':wd(corrected))+'</b><span class="muted">'+(corrected===0?'Today would have been the due date.':'This is the age to use when comparing development'+months(corrected)+'.')+'</span></div>';
+    }
+    if (corr>0) h += '<div class="res-row"><small>Due date (40 weeks)</small><b style="font-size:1.15rem">'+fmt(due)+'</b><span class="muted">Born '+wd(corr)+' early.</span></div>';
+    out.innerHTML = h;
+  }
+  f.addEventListener('submit', function(e){ e.preventDefault(); isExample=false; calc(); });
+  [birth,gaw,gad,ref].forEach(function(el){ el.addEventListener('input', function(){ isExample=false; }); });
+  calc();
+
+  /* Checklist */
+  var KEY = 'ucin-checklist-v1', boxes = document.querySelectorAll('#checklist input[type=checkbox]');
+  var fill = document.getElementById('chkFill'), count = document.getElementById('chkCount');
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e) { state = {}; }
+  function upd(){
+    var n=0; for (var i=0;i<boxes.length;i++) if (boxes[i].checked) n++;
+    count.textContent = n+' of '+boxes.length; fill.style.width = (100*n/boxes.length)+'%';
+  }
+  for (var j=0;j<boxes.length;j++){
+    boxes[j].checked = !!state[boxes[j].id];
+    boxes[j].addEventListener('change', function(){ state[this.id]=this.checked; try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} upd(); });
+  }
+  document.getElementById('chkReset').addEventListener('click', function(){ for (var i=0;i<boxes.length;i++) boxes[i].checked=false; state={}; try{ localStorage.removeItem(KEY); }catch(e){} upd(); });
+  upd();
+})();
+</script>
+</body>
+</html>
