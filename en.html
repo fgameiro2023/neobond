@@ -172,17 +172,53 @@ abbr[title]{text-decoration:underline dotted;text-underline-offset:3px;cursor:he
   .wordmark .tag{display:none}
   .tag-m{display:block;margin:-.35rem 0 .6rem;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;line-height:1.35}
 }
-.menu-btn{display:none;background:var(--primary-soft);color:var(--primary);border:0;border-radius:10px;padding:.5rem .8rem;font:inherit;font-weight:700;cursor:pointer}
-nav.main ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0;justify-content:space-between}
-nav.main a{display:block;padding:.4rem .4rem;border-radius:8px;text-decoration:none;color:var(--muted);font-size:.86rem;font-weight:700}
-nav.main a:hover{color:var(--ink);background:var(--primary-soft)}
-nav.main a[aria-current="page"]{color:var(--primary);background:var(--primary-soft)}
-@media (max-width:1140px){
-  .menu-btn{display:block}
-  nav.main{display:none;padding-bottom:.8rem}
-  nav.main.open{display:block}
-  nav.main ul{display:grid;grid-template-columns:1fr 1fr;gap:.25rem}
+.menu-btn{display:none;align-items:center;gap:.45rem;background:var(--primary-soft);color:var(--primary);border:0;border-radius:10px;padding:.5rem .8rem;font:inherit;font-weight:700;cursor:pointer}
+.menu-btn .burger path{transition:transform .2s,opacity .2s;transform-origin:12px 12px}
+.menu-btn[aria-expanded="true"] .l1{transform:translateY(5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] .l2{opacity:0}
+.menu-btn[aria-expanded="true"] .l3{transform:translateY(-5px) rotate(-45deg)}
+nav.main{border-top:1px solid var(--line)}
+nav.main ul{list-style:none;margin:0;padding:0}
+.nav-l{display:flex;align-items:stretch;gap:.1rem}
+.nav-l > li{position:relative}
+.nav-l > li > a,.grp-btn{display:flex;align-items:center;gap:.35rem;height:100%;padding:.5rem .7rem;background:none;border:0;font:inherit;font-size:.86rem;font-weight:600;color:var(--ink);text-decoration:none;cursor:pointer;position:relative}
+.nav-l > li > a b{font-weight:600}
+.nav-l > li > a::after,.grp-btn::after{content:"";position:absolute;left:.7rem;right:.7rem;bottom:-1px;height:2px;border-radius:3px 3px 0 0;background:var(--primary);transform:scaleX(0);transition:transform .2s}
+.nav-l > li > a:hover,.grp-btn:hover,.grp.open .grp-btn{color:var(--primary)}
+.nav-l > li > a[aria-current="page"],.grp.has-current .grp-btn{color:var(--primary)}
+.nav-l > li > a[aria-current="page"]::after,.grp.has-current .grp-btn::after{transform:scaleX(1)}
+.grp-btn .chev{transition:transform .2s;opacity:.7}
+.grp.open .grp-btn .chev{transform:rotate(180deg)}
+.drop{display:none;position:absolute;top:calc(100% + 4px);left:0;min-width:240px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 26px rgba(40,20,70,.12);padding:.3rem;z-index:20}
+.grp.open .drop{display:block;animation:dropIn .16s ease-out}
+@keyframes dropIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.drop a{display:grid;gap:0;padding:.4rem .6rem;border-radius:8px;text-decoration:none;border-left:3px solid transparent}
+.drop a b{color:var(--ink);font-size:.86rem;font-weight:700}
+.drop a span{color:var(--muted);font-size:.74rem;line-height:1.3}
+.drop a:hover{background:var(--primary-soft)}
+.drop a[aria-current="page"]{background:var(--primary-soft);border-left-color:var(--primary)}
+.drop a[aria-current="page"] b{color:var(--primary)}
+@media (max-width:900px){
+  .menu-btn{display:flex}
+  nav.main{display:none;padding:.2rem 0 .6rem}
+  nav.main.open{display:block;animation:dropIn .18s ease-out}
+  .nav-l{display:block}
+  .nav-l > li > a{padding:.4rem .6rem;border-radius:8px;font-size:.88rem}
+  .nav-l > li > a::after{display:none}
+  .nav-l > li > a[aria-current="page"]{background:var(--primary-soft)}
+  .grp{margin-top:.25rem}
+  .grp-btn{pointer-events:none;padding:.35rem .6rem .1rem;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)!important;font-weight:800}
+  .grp-btn::after,.grp-btn .chev{display:none}
+  .drop{display:block;position:static;min-width:0;border:0;box-shadow:none;padding:0;animation:none!important}
+  .drop ul{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .drop a{padding:.4rem .6rem}
+  .drop a b{font-size:.88rem;font-weight:600}
+  .drop a span{display:none}
 }
+@media (max-width:340px){ .drop ul{grid-template-columns:1fr} }
+@media (max-width:400px){ .menu-btn{padding:.55rem .6rem} .mb-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap} }
+@media print{nav.main{display:none!important}}
+@media (prefers-reduced-motion:reduce){.drop,.grp.open .drop,nav.main.open{animation:none}}
 
 /* Vistas */
 main{padding-block:2rem 3rem}
@@ -364,7 +400,7 @@ footer .legal{margin-top:1.1rem;padding-top:.8rem;border-top:1px solid var(--lin
 .card:hover,.tile:hover{border-color:color-mix(in srgb,var(--primary) 45%,var(--line));box-shadow:0 10px 28px -14px color-mix(in srgb,var(--primary) 40%,transparent);transform:translateY(-2px)}
 .btn{transition:transform .15s,box-shadow .2s,filter .2s}
 .btn:hover{transform:translateY(-1px);box-shadow:0 8px 20px -10px var(--primary)}
-nav.main a{position:relative;transition:color .15s,background .15s}
+nav.main a{transition:color .15s,background .15s}
 details summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
 details summary::-webkit-details-marker{display:none}
 details summary::after{content:"";flex:none;width:.6rem;height:.6rem;border-right:2.5px solid var(--primary);border-bottom:2.5px solid var(--primary);transform:rotate(45deg) translateY(-2px);transition:transform .25s}
@@ -462,24 +498,12 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
       </a>
       <div class="bar-end">
         <nav class="lang" aria-label="Language / Língua"><a href="index.html" lang="pt-PT" hreflang="pt-PT" title="Português" data-lang-go="pt">PT</a><a href="en.html" lang="en" hreflang="en" title="English" data-lang-go="en" aria-current="true">EN</a></nav>
-        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav"><svg class="burger" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg><span class="mb-t">Menu</span></button>
       </div>
     </div>
     <p class="tag-m" aria-hidden="true">Together in the Neonatal Intensive Care Unit (NICU)</p>
     <nav class="main" id="nav" aria-label="Sections">
-      <ul>
-        <li><a href="#inicio">Home</a></li>
-        <li><a href="#unidade">The Unit</a></li>
-        <li><a href="#pais">Your role</a></li>
-        <li><a href="#emocoes">Emotions and family</a></li>
-        <li><a href="#ferramentas">Diary and calculator</a></li>
-        <li><a href="#tradutor"><abbr title="Neonatal Intensive Care Unit">NICU</abbr> Translator</a></li>
-        <li><a href="#glossario">Glossary</a></li>
-        <li><a href="#graduados">Graduates</a></li>
-        <li><a href="#alta">Going home</a></li>
-        <li><a href="#cadeira">Car seat</a></li>
-        <li><a href="#sobre">Credits</a></li>
-      </ul>
+      <ul class="nav-l"><li class="solo"><a href="#inicio"><b>Home</b></a></li><li class="grp"><button class="grp-btn" type="button" aria-expanded="false">In the NICU<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="drop"><ul><li><a href="#unidade"><b>The Unit</b><span>Rules, routines and frequently asked questions</span></a></li><li><a href="#tradutor"><b><abbr title="Neonatal Intensive Care Unit">NICU</abbr> Translator</b><span>The equipment and the monitor, explained</span></a></li><li><a href="#glossario"><b>Glossary</b><span>The words you will hear</span></a></li></ul></div></li><li class="grp"><button class="grp-btn" type="button" aria-expanded="false">You and your baby<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="drop"><ul><li><a href="#pais"><b>Your role</b><span>How to take part in your baby's care</span></a></li><li><a href="#emocoes"><b>Emotions and family</b><span>What you feel and how to look after yourselves</span></a></li><li><a href="#ferramentas"><b>Diary and calculator</b><span>Recording the journey and corrected age</span></a></li></ul></div></li><li class="grp"><button class="grp-btn" type="button" aria-expanded="false">On the way home<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="drop"><ul><li><a href="#alta"><b>Going home</b><span>Preparing for discharge and warning signs</span></a></li><li><a href="#cadeira"><b>Car seat</b><span>The first car journey</span></a></li><li><a href="#graduados"><b>Graduates</b><span>Stories from families who have been here</span></a></li></ul></div></li><li class="solo"><a href="#sobre"><b>Credits</b></a></li></ul>
     </nav>
   </div>
 </header>
@@ -1071,6 +1095,19 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
   var anchors = {canguru:'pais', sinais:'alta'};
   var navLinks = document.querySelectorAll('nav.main a');
   var nav = document.getElementById('nav'), menuBtn = document.getElementById('menuBtn');
+  var groups = document.querySelectorAll('nav.main .grp');
+  function closeGroups(except){
+    for (var g=0; g<groups.length; g++) if (groups[g] !== except){ groups[g].classList.remove('open'); groups[g].querySelector('.grp-btn').setAttribute('aria-expanded','false'); }
+  }
+  for (var g=0; g<groups.length; g++) (function(grp){
+    var btn = grp.querySelector('.grp-btn');
+    btn.addEventListener('click', function(){
+      closeGroups(grp);
+      var o = grp.classList.toggle('open'); btn.setAttribute('aria-expanded', o ? 'true':'false');
+    });
+  })(groups[g]);
+  document.addEventListener('click', function(e){ if (!e.target.closest('.grp')) closeGroups(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeGroups(); });
 
   function route(){
     var h = (location.hash || '#inicio').slice(1);
@@ -1081,6 +1118,8 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
       if (a.getAttribute('href') === '#'+view) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
     }
     nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false');
+    closeGroups();
+    for (var g=0; g<groups.length; g++) groups[g].classList.toggle('has-current', !!groups[g].querySelector('a[aria-current]'));
     if (anchors[h]) { var t = document.getElementById(h); if (t) { t.scrollIntoView(); return; } }
     window.scrollTo(0,0);
   }
@@ -1105,7 +1144,7 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
   var baseTitle = document.title;
   function setTitle(){
     var cur = document.querySelector('nav.main a[aria-current="page"]');
-    document.title = (cur && cur.getAttribute('href') !== '#inicio') ? cur.textContent.trim() + ' · NeoBond' : baseTitle;
+    document.title = (cur && cur.getAttribute('href') !== '#inicio') ? (cur.querySelector('b')||cur).textContent.trim() + ' · NeoBond' : baseTitle;
   }
   window.addEventListener('hashchange', setTitle); setTitle();
   var toTop = document.getElementById('toTop');
