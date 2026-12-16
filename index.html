@@ -551,6 +551,7 @@ ol.tl li::before{content:counter(tl);position:absolute;left:0;top:0;width:2.2rem
 ol.tl li:not(:last-child)::after{content:"";position:absolute;left:1.05rem;top:2.4rem;bottom:.2rem;border-left:2px dotted var(--line)}
 ol.tl b{font-family:var(--display);font-size:1.08rem;padding-top:.2rem}
 fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
+.mapa-intro{color:var(--muted);margin:.2rem 0 1rem}.mapa-grp{font-family:var(--body);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin:1.4rem 0 .6rem;display:flex;align-items:center;gap:.6rem}.mapa-grp::after{content:"";flex:1;height:1px;background:var(--line)}.mapa-alerta{grid-template-columns:1fr!important;margin-top:.9rem}
 /* Título (proposta A, 2026-12-16) */
 .wordmark{position:relative}
 .wm{position:relative;z-index:2;font-family:"Fraunces",var(--display);font-style:italic;font-weight:900;font-size:clamp(2.6rem,1.4rem + 4vw,4.3rem);letter-spacing:-.045em;font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1;line-height:.9}
@@ -618,18 +619,27 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
 
   <section class="block" aria-labelledby="t-mapa">
     <h2 id="t-mapa">Por onde começar</h2>
+    <p class="mapa-intro">Não precisam de ler tudo de uma vez. Escolham o que faz sentido para o momento que estão a viver.</p>
+    <h3 class="mapa-grp">Na <abbr title="Unidade de Cuidados Intensivos Neonatais">UCIN</abbr></h3>
     <div class="tiles">
-      <a class="tile" href="#unidade"><b>Regras e perguntas frequentes</b><span>Lavagem das mãos, visitas e quem é quem na equipa.</span></a>
-      <a class="tile" href="#pais"><b>O vosso papel</b><span>Método Canguru, leite materno, em que cuidados podem colaborar e como ler os sinais do bebé.</span></a>
-      <a class="tile" href="#emocoes"><b>Emoções e família</b><span>Culpa, medo, cansaço, irmãos em casa e apoio ao casal.</span></a>
-      <a class="tile" href="#ferramentas"><b>Diário e calculadora</b><span>Diário para imprimir e cálculo da idade corrigida.</span></a>
-      <a class="tile" href="#tradutor"><b>O Tradutor da <abbr title="Unidade de Cuidados Intensivos Neonatais">UCIN</abbr></b><span>O que cada aparelho faz e porque é que o monitor apita.</span></a>
+      <a class="tile" href="#unidade"><b>A Unidade</b><span>Lavagem das mãos, presença dos pais, quem é quem na equipa e perguntas frequentes.</span></a>
+      <a class="tile" href="#tradutor"><b>Tradutor da <abbr title="Unidade de Cuidados Intensivos Neonatais">UCIN</abbr></b><span>Como ler o monitor, o que fazer quando apita e para que serve cada aparelho.</span></a>
       <a class="tile" href="#glossario"><b>Glossário</b><span>Termos médicos explicados em linguagem simples.</span></a>
-      <a class="tile" href="#graduados"><b>Canto dos Graduados</b><span>Histórias de bebés que passaram pela <abbr title="Unidade de Cuidados Intensivos Neonatais">UCIN</abbr>.</span></a>
-      <a class="tile" href="#alta"><b>Ir para casa</b><span>Checklist da alta, cuidados em casa e sono seguro.</span></a>
-      <a class="tile" href="#cadeira"><b>Cadeira auto</b><span>Escolher, instalar e ajustar a cadeira, e o teste de tolerância.</span></a>
-      <a class="tile urgent" href="#sinais"><b>Sinais de alerta</b><span>Quando ficar tranquilo, quando ir à urgência e quando ligar 112.</span></a>
     </div>
+    <h3 class="mapa-grp">Vocês e o bebé</h3>
+    <div class="tiles">
+      <a class="tile" href="#pais"><b>O vosso papel</b><span>O que podem fazer hoje, ler os sinais do bebé, leite materno e Método Canguru.</span></a>
+      <a class="tile" href="#emocoes"><b>Emoções e família</b><span>O que sentem, pequenas coisas que ajudam, quando pedir ajuda, os irmãos e o casal.</span></a>
+      <a class="tile" href="#ferramentas"><b>Diário e calculadora</b><span>Diário para imprimir e cálculo da idade corrigida.</span></a>
+    </div>
+    <h3 class="mapa-grp">A caminho de casa</h3>
+    <div class="tiles">
+      <a class="tile" href="#alta"><b>Ir para casa</b><span>Checklist da alta, banho, sono seguro, alimentação, temperatura e desenvolvimento.</span></a>
+      <a class="tile" href="#cadeira"><b>Cadeira auto</b><span>Escolher, instalar e ajustar a cadeira, e o teste de tolerância.</span></a>
+      <a class="tile" href="#graduados"><b>Graduados</b><span>Histórias de famílias que já passaram pela <abbr title="Unidade de Cuidados Intensivos Neonatais">UCIN</abbr>. Querem partilhar a vossa?</span></a>
+      <a class="tile" href="#links"><b>Links úteis</b><span>Sites oficiais sobre saúde, registo do bebé, direitos parentais e apoios.</span></a>
+    </div>
+    <div class="tiles mapa-alerta"><a class="tile urgent" href="#sinais"><b>Sinais de alerta</b><span>Quando ficar tranquilos, quando ir à urgência e quando ligar 112.</span></a></div>
   </section>
 
   <div class="note warm">
