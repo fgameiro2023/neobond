@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NeoBond · Juntos na Unidade de Cuidados Intensivos Neonatais (UCIN)</title>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="c7ae9cfb-f826-4425-b88c-eeba31a62331" data-auto-track="false" data-domains="fgameiro2023.github.io"></script>
 <meta name="claude:search" content="A bilingual guide website for parents of babies in neonatal intensive care, with unit rules, an equipment explainer with an interactive monitor, a glossary, kangaroo care guidance, a corrected-age calculator, a printable diary and a discharge checklist. Purple, calm design with cards and accordions. Also known as a NICU parent guide.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Guia para pais de bebés internados numa Unidade de Cuidados Intensivos Neonatais: equipamentos, glossário, Método Canguru, emoções, preparação para a alta e sinais de alerta.">
@@ -1182,7 +1183,7 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
       <p><b>Caráter informativo.</b> Este site tem um caráter puramente informativo e não substitui o aconselhamento médico ou de enfermagem personalizado da unidade onde o vosso filho se encontra.</p>
       <p><b>Conflito de interesses.</b> Este é um projeto independente e informativo. Não tem fins lucrativos nem financiamento de marcas comerciais de produtos para bebés ou farmacêuticas.</p>
       <p><b>Institucional.</b> Este site é uma iniciativa pessoal e não representa oficialmente a instituição hospitalar onde o autor exerce funções.</p>
-      <p><b>Privacidade.</b> Este site não recolhe dados pessoais. A calculadora funciona apenas no vosso aparelho e a checklist da alta fica guardada só no vosso navegador.</p>
+      <p><b>Privacidade.</b> Este site não recolhe dados pessoais nem usa cookies. Usa estatísticas anónimas (Umami) para saber quantas pessoas o visitam e que secções são mais consultadas. A calculadora funciona apenas no vosso aparelho e a checklist da alta fica guardada só no vosso navegador.</p>
       <p><b>Testemunhos e imagens.</b> As histórias e fotografias da secção Graduados são publicadas com consentimento escrito das famílias, que o podem retirar a qualquer momento.</p>
       <p><b>Última revisão do conteúdo:</b> dezembro de 2026.</p>
     </div>
@@ -1359,5 +1360,7 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
 
 <div id="neve" aria-hidden="true"></div>
 <script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if(!(m==11||(m==0&&n<=8)))return;document.documentElement.classList.add('natal');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var c=document.getElementById('neve');for(var i=0;i<46;i++){var f=document.createElement('i');f.textContent=i%3?'•':'❄';f.style.left=Math.random()*100+'%';f.style.fontSize=(i%3?7+Math.random()*6:12+Math.random()*9)+'px';f.style.animationDuration=(9+Math.random()*9)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.setProperty('--dx',(Math.random()*60-30)+'px');c.appendChild(f)}})();</script>
+
+<script>(function(){function v(){var h=(location.hash||'#inicio').slice(1).split(/[?&]/)[0]||'inicio';var l=document.documentElement.lang&&document.documentElement.lang.indexOf('en')===0?'en/':'';return '/neobond/'+l+h}var last='';function send(){var u=v();if(u===last)return;if(!window.umami||!umami.track){setTimeout(send,600);return}last=u;umami.track(function(p){return Object.assign({},p,{url:u,title:document.title})})}window.addEventListener('load',send);window.addEventListener('hashchange',send)})();</script>
 </body>
 </html>
