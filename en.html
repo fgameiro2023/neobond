@@ -550,6 +550,7 @@ ol.tl li::before{content:counter(tl);position:absolute;left:0;top:0;width:2.2rem
 ol.tl li:not(:last-child)::after{content:"";position:absolute;left:1.05rem;top:2.4rem;bottom:.2rem;border-left:2px dotted var(--line)}
 ol.tl b{font-family:var(--display);font-size:1.08rem;padding-top:.2rem}
 fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
+.mapa-intro{color:var(--muted);margin:.2rem 0 1rem}.mapa-grp{font-family:var(--body);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--primary);margin:1.4rem 0 .6rem;display:flex;align-items:center;gap:.6rem}.mapa-grp::after{content:"";flex:1;height:1px;background:var(--line)}.mapa-alerta{grid-template-columns:1fr!important;margin-top:.9rem}
 /* Título (proposta A, 2026-12-16) */
 .wordmark{position:relative}
 .wm{position:relative;z-index:2;font-family:"Fraunces",var(--display);font-style:italic;font-weight:900;font-size:clamp(2.6rem,1.4rem + 4vw,4.3rem);letter-spacing:-.045em;font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1;line-height:.9}
@@ -617,18 +618,27 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
 
   <section class="block" aria-labelledby="t-mapa">
     <h2 id="t-mapa">Where to start</h2>
+    <p class="mapa-intro">You don't need to read everything at once. Choose what makes sense for where you are right now.</p>
+    <h3 class="mapa-grp">In the <abbr title="Neonatal Intensive Care Unit">NICU</abbr></h3>
     <div class="tiles">
-      <a class="tile" href="#unidade"><b>Rules and frequently asked questions</b><span>Handwashing, visits and who is who in the team.</span></a>
-      <a class="tile" href="#pais"><b>Your role</b><span>Kangaroo Care, breast milk, the care you can help with and how to read your baby's cues.</span></a>
-      <a class="tile" href="#emocoes"><b>Emotions and family</b><span>Guilt, fear, tiredness, siblings at home and support for couples.</span></a>
-      <a class="tile" href="#ferramentas"><b>Diary and calculator</b><span>Printable diary and corrected age calculator.</span></a>
-      <a class="tile" href="#tradutor"><b>The <abbr title="Neonatal Intensive Care Unit">NICU</abbr> Translator</b><span>What each piece of equipment does and why the monitor beeps.</span></a>
+      <a class="tile" href="#unidade"><b>The Unit</b><span>Handwashing, parents being there, who is who in the team and frequently asked questions.</span></a>
+      <a class="tile" href="#tradutor"><b><abbr title="Neonatal Intensive Care Unit">NICU</abbr> Translator</b><span>How to read the monitor, what to do when it beeps and what each device is for.</span></a>
       <a class="tile" href="#glossario"><b>Glossary</b><span>Medical terms explained in plain language.</span></a>
-      <a class="tile" href="#graduados"><b>Graduates' Corner</b><span>Stories of babies who spent time in the <abbr title="Neonatal Intensive Care Unit">NICU</abbr>.</span></a>
-      <a class="tile" href="#alta"><b>Going home</b><span>Discharge checklist, care at home and safe sleep.</span></a>
-      <a class="tile" href="#cadeira"><b>Car seat</b><span>Choosing, fitting and adjusting the seat, and the car seat test.</span></a>
-      <a class="tile urgent" href="#sinais"><b>Warning signs</b><span>When to stay calm, when to go to the emergency department and when to call 112.</span></a>
     </div>
+    <h3 class="mapa-grp">You and your baby</h3>
+    <div class="tiles">
+      <a class="tile" href="#pais"><b>Your role</b><span>What you can do today, reading your baby's cues, breast milk and Kangaroo Care.</span></a>
+      <a class="tile" href="#emocoes"><b>Emotions and family</b><span>What you may feel, small things that help, when to ask for help, siblings and your relationship.</span></a>
+      <a class="tile" href="#ferramentas"><b>Diary and calculator</b><span>Printable diary and corrected age calculator.</span></a>
+    </div>
+    <h3 class="mapa-grp">On the way home</h3>
+    <div class="tiles">
+      <a class="tile" href="#alta"><b>Going home</b><span>Discharge checklist, bathing, safe sleep, feeding, temperature and development.</span></a>
+      <a class="tile" href="#cadeira"><b>Car seat</b><span>Choosing, fitting and adjusting the seat, and the car seat test.</span></a>
+      <a class="tile" href="#graduados"><b>Graduates</b><span>Stories from families who have been through the <abbr title="Neonatal Intensive Care Unit">NICU</abbr>. Would you like to share yours?</span></a>
+      <a class="tile" href="#links"><b>Useful links</b><span>Official websites on health, registering your baby, parental rights and financial support.</span></a>
+    </div>
+    <div class="tiles mapa-alerta"><a class="tile urgent" href="#sinais"><b>Warning signs</b><span>When to stay calm, when to go to the emergency department and when to call 112.</span></a></div>
   </section>
 
   <div class="note warm">
