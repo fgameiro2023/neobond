@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NeoBond · Together in the Neonatal Intensive Care Unit (NICU)</title>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="c7ae9cfb-f826-4425-b88c-eeba31a62331" data-auto-track="false" data-domains="fgameiro2023.github.io"></script>
 <meta name="claude:search" content="A bilingual guide website for parents of babies in neonatal intensive care, with unit rules, an equipment explainer with an interactive monitor, a glossary, kangaroo care guidance, a corrected-age calculator, a printable diary and a discharge checklist. Purple, calm design with cards and accordions. Also known as a NICU parent guide.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="A guide for parents of babies in a Neonatal Intensive Care Unit (NICU): equipment, glossary, Kangaroo Care, emotions, getting ready for discharge and warning signs.">
@@ -1181,7 +1182,7 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
       <p><b>Information only.</b> This site is for information only and does not replace the personalised medical or nursing advice of the unit where your baby is being cared for.</p>
       <p><b>Conflicts of interest.</b> This is an independent, informative project. It is non-profit and receives no funding from baby product or pharmaceutical brands.</p>
       <p><b>Institutional.</b> This site is a personal initiative and does not officially represent the hospital where the author works.</p>
-      <p><b>Privacy.</b> This site does not collect personal data. The calculator works only on your device, and the discharge checklist is saved only in your browser.</p>
+      <p><b>Privacy.</b> This site does not collect personal data or use cookies. It uses anonymous statistics (Umami) to know how many people visit it and which sections are read most. The calculator works only on your device, and the discharge checklist is saved only in your browser.</p>
       <p><b>Testimonials and images.</b> The stories and photos in the Graduates section are published with the families' written consent, which they can withdraw at any time.</p>
       <p><b>Content last reviewed:</b> December 2026.</p>
     </div>
@@ -1358,5 +1359,7 @@ fieldset .more{font-weight:700;font-size:.95rem;margin-top:.2rem}
 
 <div id="neve" aria-hidden="true"></div>
 <script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if(!(m==11||(m==0&&n<=8)))return;document.documentElement.classList.add('natal');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;var c=document.getElementById('neve');for(var i=0;i<46;i++){var f=document.createElement('i');f.textContent=i%3?'•':'❄';f.style.left=Math.random()*100+'%';f.style.fontSize=(i%3?7+Math.random()*6:12+Math.random()*9)+'px';f.style.animationDuration=(9+Math.random()*9)+'s';f.style.animationDelay=(-Math.random()*18)+'s';f.style.setProperty('--dx',(Math.random()*60-30)+'px');c.appendChild(f)}})();</script>
+
+<script>(function(){function v(){var h=(location.hash||'#inicio').slice(1).split(/[?&]/)[0]||'inicio';var l=document.documentElement.lang&&document.documentElement.lang.indexOf('en')===0?'en/':'';return '/neobond/'+l+h}var last='';function send(){var u=v();if(u===last)return;if(!window.umami||!umami.track){setTimeout(send,600);return}last=u;umami.track(function(p){return Object.assign({},p,{url:u,title:document.title})})}window.addEventListener('load',send);window.addEventListener('hashchange',send)})();</script>
 </body>
 </html>
